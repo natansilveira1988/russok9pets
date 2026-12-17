@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Russo · Adestramento, cão de assistência e cão de proteção em São Paulo</title>
+<meta name="description" content="Não existe cão difícil, existe falta de conhecimento. Adestramento para a família, cão de assistência para TEA e cão de proteção em São Paulo, sem agressão. Fale comigo no WhatsApp.">
+<meta property="og:title" content="Russo · Não existe cão difícil">
+<meta property="og:description" content="Adestrador em São Paulo desde 2014. Adestramento, cão de assistência e cão de proteção, sem agressão.">
+<meta property="og:image" content="https://russok9pets.com.br/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://russok9pets.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://russok9pets.com.br/">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="icon" href="img/k9-pets-club.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/capa-russo-caes.webp">
+<style>
+/* =========================================================
+   OS 5 VALORES PARA AJUSTAR (o resto da página segue estes)
+   1. --destaque      a cor de destaque (vermelho do kit)
+   2. --titulo-max    o tamanho máximo do título da capa
+   3. --parallax      quanto a foto da capa segue o mouse (px)
+   4. --dur-m         a duração padrão das animações
+   5. --stagger       o atraso entre itens de uma lista
+   ========================================================= */
+:root{
+  --destaque:#E3202A;
+  --titulo-max:150px;
+  --parallax:18;
+  --dur-m:.8s;
+  --stagger:90ms;
+
+  /* paleta do kit de marca v1 */
+  --preto:#0B0B0B; --creme:#F3EBDD; --bege:#E7D9C2; --caramelo:#C9965C; --cinza:#8F897F;
+  --preto-2:#151413;
+
+  /* movimento: as mesmas curvas e durações na página toda */
+  --ease:cubic-bezier(.2,.7,.1,1);
+  --ease-in-out:cubic-bezier(.65,0,.35,1);
+  --dur-s:.35s; --dur-l:1.2s;
+
+  --f-titulo:"Anton",Impact,"Arial Narrow",sans-serif;
+  --f-apoio:"Barlow Condensed","Arial Narrow",sans-serif;
+  --f-texto:"Barlow",system-ui,sans-serif;
+  --margem:clamp(20px,5vw,72px);
+  --max:1240px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--preto);color:var(--creme);font:400 18px/1.6 var(--f-texto);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:400}
+p{margin:0 0 1em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--margem)}
+.rotulo{font:600 13px/1.2 var(--f-apoio);letter-spacing:.18em;text-transform:uppercase}
+.rotulo .ponto{color:var(--destaque)}
+.titulo{font-family:var(--f-titulo);text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+.vermelho{color:var(--destaque)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--destaque);outline-offset:3px;border-radius:4px}
+
+/* ---------- botões ---------- */
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;border-radius:999px;
+  font:700 16px/1 var(--f-apoio);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;
+  border:1.5px solid currentColor;transition:background var(--dur-s) var(--ease),color var(--dur-s) var(--ease),transform var(--dur-s) var(--ease),border-color var(--dur-s) var(--ease)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn--zap{background:var(--destaque);border-color:var(--destaque);color:#fff}
+.btn--zap:hover{background:#fff;color:var(--preto);border-color:#fff;transform:translateY(-2px)}
+.btn--linha:hover{background:var(--creme);color:var(--preto);border-color:var(--creme)}
+.claro .btn--linha:hover{background:var(--preto);color:var(--creme);border-color:var(--preto)}
+
+/* ---------- topo ---------- */
+.topo{position:fixed;inset:0 0 auto;z-index:50;transition:background var(--dur-s) var(--ease),transform var(--dur-m) var(--ease)}
+.topo.rolou{background:rgba(11,11,11,.86);backdrop-filter:blur(10px)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:88px;transition:height var(--dur-s) var(--ease)}
+.topo.rolou .wrap{height:72px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marca img{width:64px;height:64px;border-radius:50%;transition:width var(--dur-s) var(--ease),height var(--dur-s) var(--ease)}
+.topo.rolou .marca img{width:48px;height:48px}
+.marca span{font:400 30px/1 var(--f-titulo);letter-spacing:.04em}
+.menu{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font:600 14px/1 var(--f-apoio);letter-spacing:.16em;text-transform:uppercase;opacity:.8;transition:opacity var(--dur-s)}
+.menu a:hover{opacity:1;color:var(--destaque)}
+.topo .btn{min-height:44px;padding:0 18px;font-size:14px}
+
+/* ---------- capa ---------- */
+.capa{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;isolation:isolate;padding:110px 0 72px}
+.capa__luz{position:absolute;z-index:-3;right:-10%;top:10%;width:70vw;height:70vw;max-width:980px;max-height:980px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,150,92,.42),rgba(201,150,92,.08) 45%,transparent 68%);filter:blur(10px)}
+.capa__fundo{position:absolute;z-index:-2;right:-2vw;bottom:-4vw;font:400 clamp(120px,30vw,460px)/.8 var(--f-titulo);
+  color:transparent;-webkit-text-stroke:1.5px rgba(243,235,221,.12);white-space:nowrap;pointer-events:none;user-select:none}
+.capa__foto{position:absolute;z-index:-1;right:max(0px,calc((100vw - var(--max))/2 - 40px));bottom:0;width:min(52vw,780px);will-change:transform}
+.capa__russo{position:relative;width:100%;height:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.55))}
+.capa__assist{position:absolute;left:-38%;top:14%;width:54%;aspect-ratio:3/4;margin:0;border-radius:22px;overflow:hidden;transform:rotate(-5deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.8);border:4px solid var(--creme)}
+.capa__assist img{width:100%;height:100%;object-fit:cover;object-position:40% 60%}
+.capa__assist figcaption{position:absolute;left:10px;bottom:10px;background:var(--destaque);color:#fff;font:600 12px/1 var(--f-apoio);letter-spacing:.1em;text-transform:uppercase;padding:7px 10px;border-radius:99px}
+.capa__foto::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(transparent,var(--preto))}
+.capa > .wrap{width:100%}
+.capa__texto{position:relative;max-width:min(58%,720px)}
+.capa .rotulo{margin-bottom:22px;color:var(--bege)}
+.capa h1{font-size:clamp(60px,10.4vw,var(--titulo-max))}
+.capa h1 .linha{display:block;overflow:hidden;padding:.14em 0 .04em;margin-top:-.14em}
+.capa h1 .linha > span{display:inline-block}
+.risca{position:relative;display:inline-block}
+.risca::after{content:"";position:absolute;left:-2%;right:-2%;top:47%;height:.09em;background:var(--destaque);transform:scaleX(0);transform-origin:left;border-radius:2px}
+.capa__sub{font:600 clamp(26px,3.4vw,40px)/1.05 var(--f-apoio);text-transform:uppercase;letter-spacing:.02em;margin:18px 0 18px}
+.capa__lead{max-width:520px;color:rgba(243,235,221,.82)}
+.capa__acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.rolar{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(var(--creme),transparent);opacity:.5}
+
+/* entrada da capa (a "assinatura": o título sobe e o vermelho risca o DIFÍCIL) */
+.js .capa h1 .linha > span{transform:translateY(105%)}
+.js .capa .surge{opacity:0;transform:translateY(16px)}
+.js .capa.pronta h1 .linha > span{transform:none;transition:transform var(--dur-l) var(--ease)}
+.js .capa.pronta h1 .linha:nth-child(2) > span{transition-delay:.12s}
+.js .capa.pronta h1 .linha:nth-child(3) > span{transition-delay:.24s}
+.js .capa.pronta .risca::after{transform:scaleX(1);transition:transform .7s var(--ease-in-out) 1.15s}
+.js .capa.pronta .risca{color:transparent;-webkit-text-stroke:2px var(--creme);transition:color .5s var(--ease) 1.4s}
+.js .capa.pronta .surge{opacity:1;transform:none;transition:opacity var(--dur-m) var(--ease),transform var(--dur-m) var(--ease);transition-delay:calc(1.5s + var(--i,0) * var(--stagger))}
+.no-js .risca::after{transform:scaleX(1)}
+
+/* ---------- números ---------- */
+.numeros{border-top:1px solid rgba(243,235,221,.14);border-bottom:1px solid rgba(243,235,221,.14)}
+.numeros ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.numeros li{padding:34px 0 30px;border-left:1px solid rgba(243,235,221,.14);padding-left:28px}
+.numeros li:first-child{border-left:0;padding-left:0}
+.numeros strong{display:block;font:400 clamp(44px,6vw,76px)/1 var(--f-titulo)}
+.numeros strong em{font-style:normal;color:var(--destaque)}
+.numeros li > span{display:block;margin-top:8px;font:600 14px/1.3 var(--f-apoio);letter-spacing:.14em;text-transform:uppercase;color:var(--bege)}
+
+/* ---------- seções claras ---------- */
+.claro{background:var(--creme);color:var(--preto)}
+.bege{background:var(--bege);color:var(--preto)}
+.secao{padding:clamp(88px,12vw,160px) 0}
+.secao h2{font-size:clamp(48px,8vw,112px)}
+.secao .rotulo{margin-bottom:20px;color:#5f5a53}
+.escuro .rotulo{color:var(--bege)}
+.intro{max-width:640px;font-size:20px;margin-top:26px}
+
+/* dores */
+.dores{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,96px);align-items:start}
+.lista-dor{list-style:none;margin:0;padding:0}
+.lista-dor li{display:flex;gap:18px;align-items:baseline;padding:20px 0;border-top:1px solid rgba(11,11,11,.16);font:600 clamp(22px,2.4vw,30px)/1.15 var(--f-apoio);text-transform:uppercase}
+.lista-dor li:last-child{border-bottom:1px solid rgba(11,11,11,.16)}
+.lista-dor b{font:400 15px var(--f-titulo);color:#B3141C;min-width:28px}
+.virada{margin-top:40px;font:400 clamp(30px,3.6vw,46px)/1 var(--f-titulo);text-transform:uppercase}
+
+/* serviços */
+.servicos{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:56px}
+.card{grid-column:span 2;position:relative;background:var(--creme);border-radius:22px;padding:30px 28px 32px;display:flex;flex-direction:column;
+  transition:transform var(--dur-s) var(--ease),box-shadow var(--dur-s) var(--ease)}
+.card:nth-child(4),.card:nth-child(5){grid-column:span 3}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 40px -22px rgba(11,11,11,.45)}
+.card .num{font:400 15px var(--f-titulo);color:#7a5326;letter-spacing:.06em}
+.card h3{font:400 clamp(30px,2.8vw,40px)/1 var(--f-titulo);text-transform:uppercase;margin:14px 0 14px}
+.card p{font-size:17px;color:#2b2926;margin:0}
+.card .tag{align-self:flex-start;margin-top:auto;padding-top:22px;font:700 13px/1 var(--f-apoio);letter-spacing:.14em;text-transform:uppercase;color:var(--destaque)}
+.card--escuro{background:var(--preto);color:var(--creme)}
+.card--escuro p{color:rgba(243,235,221,.78)}
+
+/* método */
+.escuro{background:var(--preto);color:var(--creme)}
+.passos{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.passos li{padding:0 28px 0 0;border-top:2px solid rgba(243,235,221,.16);position:relative}
+.passos li::before{content:"";position:absolute;left:0;top:-2px;height:2px;width:0;background:var(--destaque);transition:width 1s var(--ease)}
+.passos li.is-in::before{width:100%;transition-delay:calc(var(--i,0) * var(--stagger) + .2s)}
+.passos .n{display:block;font:400 clamp(56px,6vw,88px)/1 var(--f-titulo);color:transparent;-webkit-text-stroke:1.5px var(--caramelo);margin:26px 0 14px}
+.passos h3{font:700 24px/1.1 var(--f-apoio);text-transform:uppercase;letter-spacing:.04em;margin-bottom:10px}
+.passos p{color:rgba(243,235,221,.76);font-size:17px}
+.assinatura{margin-top:72px;font:400 clamp(34px,5vw,64px)/1 var(--f-titulo);text-transform:uppercase}
+
+/* prova: do campo para casa */
+.prova{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;margin-top:56px;align-items:end}
+.foto{position:relative;border-radius:22px;overflow:hidden;background:#d8c7aa}
+.foto img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.foto:hover img{transform:scale(1.04)}
+.foto::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(transparent,rgba(11,11,11,.62));pointer-events:none}
+.foto figcaption{z-index:1;position:absolute;left:16px;bottom:16px;right:16px;font:600 13px/1.3 var(--f-apoio);letter-spacing:.12em;text-transform:uppercase;color:var(--creme);text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.prova .f1{grid-column:1 / span 4;aspect-ratio:4/5}
+.prova .f2{grid-column:5 / span 4;aspect-ratio:4/5}
+.prova .txt{grid-column:9 / span 4;align-self:center}
+.prova .txt p{font-size:18px}
+.prova .txt h3{font:400 clamp(32px,3vw,44px)/1 var(--f-titulo);text-transform:uppercase;margin-bottom:16px}
+.faixa-shark{margin-top:88px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center;border-top:1px solid rgba(11,11,11,.16);padding-top:56px}
+.faixa-shark h3{font:400 clamp(40px,5vw,72px)/.95 var(--f-titulo);text-transform:uppercase}
+
+/* quem sou eu */
+.quem{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,96px);align-items:center}
+.quem__foto{position:relative;max-width:440px;justify-self:center;width:100%}
+.quem__foto img{position:relative;width:100%;aspect-ratio:2/3;object-fit:cover;object-position:50% 50%;border-radius:24px}
+.citacao{margin:34px 0 0;padding:0 0 0 22px;border-left:3px solid var(--destaque);font:600 clamp(24px,2.4vw,32px)/1.15 var(--f-apoio);text-transform:uppercase}
+.citacao cite{display:block;margin-top:10px;font:500 14px var(--f-apoio);letter-spacing:.14em;color:var(--bege);font-style:normal}
+
+/* pra quem não é */
+.nao{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.nao div{border:1.5px solid rgba(11,11,11,.2);border-radius:22px;padding:28px}
+.nao b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--destaque);color:#fff;font:700 22px/1 var(--f-texto);margin-bottom:16px}
+.nao p{margin:0;font:600 22px/1.15 var(--f-apoio);text-transform:uppercase}
+
+/* dúvidas */
+.faq{max-width:880px;margin-top:48px}
+.faq details{border-top:1px solid rgba(11,11,11,.16)}
+.faq details:last-child{border-bottom:1px solid rgba(11,11,11,.16)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;min-height:56px;
+  font:600 clamp(21px,2.2vw,26px)/1.2 var(--f-apoio);text-transform:uppercase}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid currentColor;position:relative;transition:transform var(--dur-s) var(--ease),background var(--dur-s)}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
+.faq summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--destaque);border-color:var(--destaque);color:#fff}
+.faq details p{max-width:720px;padding:0 0 26px;color:#2b2926}
+
+/* chamada final */
+.final{text-align:center;padding:clamp(110px,14vw,190px) 0;position:relative;overflow:hidden}
+.final h2{font-size:clamp(56px,11vw,168px)}
+.final p{max-width:560px;margin:26px auto 34px;color:rgba(243,235,221,.8)}
+.final .btn{min-height:60px;font-size:18px;padding:0 34px}
+
+/* rodapé */
+.rodape{border-top:1px solid rgba(243,235,221,.14);padding:48px 0 110px;font-size:15px;color:rgba(243,235,221,.7)}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center}
+.rodape a{text-decoration:none}
+.rodape a:hover{color:var(--destaque)}
+.rodape .marca img{width:88px;height:88px}
+
+/* botão fixo no celular */
+.zap-fixo{display:none}
+
+
+/* as três frentes */
+.frentes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.frente{position:relative;background:var(--bege);border-radius:24px;padding:34px 30px 32px;display:flex;flex-direction:column;
+  transition:transform var(--dur-s) var(--ease),box-shadow var(--dur-s) var(--ease)}
+.frente:hover{transform:translateY(-6px);box-shadow:0 24px 44px -24px rgba(11,11,11,.5)}
+.frente .num{font:400 15px var(--f-titulo);color:#7a5326;letter-spacing:.06em}
+.frente h3{font:400 clamp(36px,3.4vw,52px)/.95 var(--f-titulo);text-transform:uppercase;margin:16px 0 16px}
+.frente__lead{font-size:18px;color:#2b2926}
+.frente ul{list-style:none;margin:6px 0 30px;padding:0}
+.frente li{position:relative;padding:12px 0 12px 22px;border-top:1px solid rgba(11,11,11,.14);font:600 18px/1.25 var(--f-apoio);text-transform:uppercase;letter-spacing:.02em}
+.frente li::before{content:"";position:absolute;left:0;top:19px;width:9px;height:9px;border-radius:50%;background:var(--destaque)}
+.frente .btn{margin-top:auto;align-self:flex-start}
+.frente--dourada{background:var(--caramelo)}
+.frente--dourada .num{color:#3d2a14}
+.frente--dourada li{border-color:rgba(11,11,11,.2)}
+.frente--escura{background:var(--preto);color:var(--creme)}
+.frente--escura .num{color:var(--caramelo)}
+.frente--escura .frente__lead{color:rgba(243,235,221,.8)}
+.frente--escura li{border-color:rgba(243,235,221,.16)}
+.extras{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.extra{border:1.5px solid rgba(11,11,11,.18);border-radius:24px;padding:26px 28px}
+.extra h3{font:400 28px/1 var(--f-titulo);text-transform:uppercase;margin-bottom:10px}
+.extra p{margin:0;font-size:16px;color:#2b2926}
+.casos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:64px}
+.caso{border-top:2px solid var(--destaque);padding-top:22px}
+.caso h3{font:700 22px/1.15 var(--f-apoio);text-transform:uppercase;letter-spacing:.03em;margin-bottom:10px}
+.caso p{font-size:17px;color:#2b2926;margin:0}
+.destaque-linha{font:400 clamp(26px,2.6vw,36px)/1 var(--f-titulo);text-transform:uppercase;color:var(--destaque);margin:26px 0 28px}
+.faixa-shark .titulo{font-size:clamp(48px,7vw,104px)}
+.faixa-shark{margin-top:0;border-top:0;padding-top:0}
+.zap-fixo:not(.mostra){visibility:hidden}
+@media (max-width:1024px){.frentes,.extras,.casos{grid-template-columns:1fr}.prova .f1{grid-column:1 / -1;aspect-ratio:4/3}}
+
+
+.imprensa{background:var(--preto);color:var(--creme);padding:44px 0;border-bottom:1px solid rgba(243,235,221,.12)}
+.imprensa .rotulo{color:var(--caramelo);margin-bottom:18px}
+.imprensa ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.imprensa a{display:block;color:inherit;text-decoration:none;border:1px solid rgba(243,235,221,.18);border-radius:18px;padding:20px 24px;min-height:44px;transition:border-color var(--dur-s) var(--ease)}
+.imprensa a:hover,.imprensa a:focus-visible{border-color:var(--destaque)}
+.imprensa b{display:block;font:400 24px/1 var(--f-titulo);text-transform:uppercase;margin-bottom:6px}
+.imprensa span{font-size:15px;color:rgba(243,235,221,.78)}
+@media (max-width:1024px){.imprensa ul{grid-template-columns:1fr}}
+
+
+.podio{margin-top:34px;max-width:360px;aspect-ratio:2/3}
+.podio small{font-size:11px;letter-spacing:.08em;opacity:.8}
+.final__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;opacity:.55;filter:grayscale(.25)}
+.final::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(11,11,11,.55),rgba(11,11,11,.85))}
+.final .wrap{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){.final__video{display:none}}
+@media (max-width:1024px){.prova .f2{grid-column:auto;aspect-ratio:4/5}.podio{max-width:300px}}
+
+.pausa{position:absolute;right:20px;bottom:20px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid rgba(243,235,221,.35);background:rgba(11,11,11,.5);color:var(--creme);font:600 13px var(--f-apoio);cursor:pointer}
+.pausa:focus-visible{outline:2px solid var(--destaque);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.pausa{display:none}}
+
+.imprensa a img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:18px;background:#fff}
+.imprensa a img.print{object-fit:contain;padding:10px}
+
+/* ---------- revelar ao rolar ---------- */
+.js .revela{opacity:0;transform:translateY(28px)}
+.js .revela.is-in{opacity:1;transform:none;transition:opacity var(--dur-m) var(--ease),transform var(--dur-m) var(--ease);transition-delay:calc(var(--i,0) * var(--stagger))}
+
+/* ---------- tablet ---------- */
+@media (max-width:1024px){
+  .menu{display:none}
+  .numeros ul{grid-template-columns:repeat(2,1fr)}
+  .numeros li:nth-child(3){border-left:0;padding-left:0}
+  .numeros li:nth-child(n+3){border-top:1px solid rgba(243,235,221,.14)}
+  .dores,.quem,.faixa-shark{grid-template-columns:1fr}
+  .servicos{grid-template-columns:1fr 1fr}
+  .card,.card:nth-child(4),.card:nth-child(5){grid-column:span 1}
+  .card:nth-child(5){grid-column:span 2}
+  .passos{grid-template-columns:1fr 1fr;row-gap:44px}
+  .prova .f1{grid-column:1 / span 7}.prova .f2{grid-column:8 / span 5}
+  .prova .txt{grid-column:1 / -1}
+  .nao{grid-template-columns:1fr}
+  .capa{display:flex;flex-direction:column;align-items:stretch;min-height:auto;padding:96px 0 48px}
+  .capa__foto{position:relative;right:auto;width:min(92vw,720px);margin:0 auto -10px;order:-1}
+  .capa__texto{max-width:none}
+  .capa__fundo{bottom:auto;top:100px;font-size:40vw}
+}
+/* ---------- celular ---------- */
+@media (max-width:640px){
+  body{font-size:17px}
+  .topo .wrap{height:62px}
+  .topo .btn{display:none}
+  .capa{padding:76px 0 36px}
+  .capa__foto{width:104%;margin:0 -4% -8px auto}
+  .capa__assist{left:-34%;top:20%;width:50%;border-width:3px}
+  .capa__assist figcaption{font-size:10px;padding:6px 8px}
+  .capa__fundo{bottom:auto;top:90px;font-size:44vw}
+  .capa__luz{width:120vw;height:120vw;right:-40%;top:0}
+  .capa h1{font-size:clamp(58px,19vw,92px)}
+  .capa__sub{font-size:24px}
+  .capa__acoes .btn{width:100%;justify-content:center}
+  .numeros li{padding:24px 0 22px 18px}
+  .numeros li > span{font-size:12px}
+  .servicos{grid-template-columns:1fr}
+  .card:nth-child(5){grid-column:span 1}
+  .passos{grid-template-columns:1fr}
+  .prova{grid-template-columns:1fr 1fr;gap:14px}
+  .prova .f1{grid-column:1 / -1}.prova .f2{grid-column:1 / -1;aspect-ratio:4/5}
+  .lista-dor li{font-size:21px}
+  .rolar{display:none}
+  .marca img{width:52px;height:52px}.marca span{font-size:26px}
+  .quem__foto{max-width:280px}
+  .zap-fixo{display:flex;position:fixed;z-index:60;left:14px;right:14px;bottom:max(14px,env(safe-area-inset-bottom));justify-content:center;
+    box-shadow:0 12px 30px rgba(0,0,0,.45);transform:translateY(140%);transition:transform var(--dur-m) var(--ease)}
+  .zap-fixo.mostra{transform:none;visibility:visible}
+}
+
+/* ---------- sem movimento para quem pediu ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .revela,.js .capa .surge{opacity:1!important;transform:none!important}
+  .js .capa h1 .linha > span{transform:none!important}
+  .risca::after{transform:scaleX(1)!important}
+  .passos li::before{width:100%}
+  .capa__foto{transform:none!important}
+}
+</style>
+</head>
+<body class="no-js">
+<script>document.body.classList.replace('no-js','js')</script>
+
+<!-- TOPO -->
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Russo, início">
+      <img src="img/k9-pets-club.webp" alt="" width="64" height="64">
+      <span>RUSSO</span>
+    </a>
+    <nav aria-label="Seções">
+      <ul class="menu">
+        <li><a href="#adestramento">Adestramento</a></li>
+        <li><a href="#assistencia">Cão de assistência</a></li>
+        <li><a href="#protecao">Proteção</a></li>
+        <li><a href="#quem">Quem sou</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--zap js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-origem="topo">WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+<!-- CAPA -->
+<section class="capa" id="capa" aria-labelledby="t-capa">
+  <div class="capa__luz" data-prof="0.4" aria-hidden="true"></div>
+  <div class="capa__fundo" data-prof="0.7" aria-hidden="true">DIFÍCIL</div>
+  <div class="capa__foto" data-prof="1">
+    <img class="capa__russo" src="img/capa-russo-caes.webp" width="1200" height="817" alt="Eu, o Russo, entre um pastor belga malinois e a Maggy, golden retriever de assistência" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <div class="capa__texto">
+      <p class="rotulo surge" style="--i:0">Adestrador em São Paulo <span class="ponto">·</span> desde 2014</p>
+      <h1 class="titulo" id="t-capa">
+        <span class="linha"><span>Não existe</span></span>
+        <span class="linha"><span>cão</span></span>
+        <span class="linha"><span><span class="risca">difícil.</span></span></span>
+      </h1>
+      <p class="capa__sub surge" style="--i:1">Existe falta de <span class="vermelho">conhecimento.</span></p>
+      <p class="capa__lead surge" style="--i:2">Adestramento para a família, cão de assistência e cão de proteção. Eu preparo o cão e ensino quem vive com ele, sem agressão.</p>
+      <div class="capa__acoes surge" style="--i:3">
+        <a class="btn btn--zap js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-origem="capa">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-zap"/></svg>
+          Me conta o caso do seu cão
+        </a>
+        <a class="btn btn--linha" href="#frentes">O que eu faço</a>
+      </div>
+    </div>
+  </div>
+  <span class="rolar" aria-hidden="true"></span>
+</section>
+
+<!-- NÚMEROS -->
+<section class="numeros" aria-label="Em números">
+  <div class="wrap">
+    <ul>
+      <li class="revela" style="--i:0"><strong data-conta="2014">2014</strong><span>Adestrando desde</span></li>
+      <li class="revela" style="--i:1"><strong><b data-conta="600">600</b><em>+</em></strong><span>Cães atendidos</span></li>
+      <li class="revela" style="--i:2"><strong data-conta="8">8</strong><span>Títulos no Mondioring</span></li>
+      <li class="revela" style="--i:3"><strong>Cat <em>3</em></strong><span>O nível máximo do esporte</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- AS TRÊS FRENTES -->
+<section class="secao claro" id="frentes" aria-labelledby="t-frentes">
+  <div class="wrap">
+    <p class="rotulo revela">O que eu faço</p>
+    <h2 class="titulo revela" id="t-frentes" style="--i:1">Três trabalhos.<br><span class="vermelho">Um jeito de treinar.</span></h2>
+    <div class="frentes">
+      <article class="frente revela" style="--i:0" id="adestramento">
+        <span class="num">01</span>
+        <h3>Adestramento</h3>
+        <p class="frente__lead">Para o cão que late, avança, puxa a guia ou destrói a casa. E para o filhote que está chegando agora.</p>
+        <ul>
+          <li>Pacote de aulas presenciais</li>
+          <li>Exercícios para fazer em casa</li>
+          <li>Dúvidas pelo WhatsApp</li>
+          <li>Internato de 30 dias para os casos que pedem treino todo dia</li>
+        </ul>
+        <a class="btn btn--linha js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20adestramento%20para%20o%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero saber do adestramento para o meu cão.">Falar sobre adestramento</a>
+      </article>
+      <article class="frente frente--dourada revela" style="--i:1" id="assistencia">
+        <span class="num">02</span>
+        <h3>Cão de assistência</h3>
+        <p class="frente__lead">Cães preparados para crianças com TEA, junto com o profissional de saúde que acompanha a criança.</p>
+        <ul>
+          <li>Treino do cão da família ou da clínica</li>
+          <li>Internato do cão comigo, com entrega técnica</li>
+          <li>Cão pronto para entrega</li>
+          <li>Plano a partir do que o terapeuta indica</li>
+        </ul>
+        <a class="btn btn--linha js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20c%C3%A3o%20de%20assist%C3%AAncia." target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero conversar sobre cão de assistência.">Falar sobre assistência</a>
+      </article>
+      <article class="frente frente--escura revela" style="--i:2" id="protecao">
+        <span class="num">03</span>
+        <h3>Cão de proteção</h3>
+        <p class="frente__lead">Proteção com controle para a família. Primeiro a obediência. Depois, por etapas, latir, morder e soltar no comando.</p>
+        <ul>
+          <li>Programa de 3 meses com encontros presenciais</li>
+          <li>Análise dos vídeos de treino que você me manda</li>
+          <li>Aula em grupo de proteção no Mondioring</li>
+          <li>Opção de internato para proteção</li>
+        </ul>
+        <a class="btn btn--linha js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20treino%20de%20prote%C3%A7%C3%A3o." target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero saber do treino de proteção.">Falar sobre proteção</a>
+      </article>
+    </div>
+    <div class="extras">
+      <div class="extra revela" style="--i:0"><h3>Mentoria</h3><p>Para quem mora longe ou tem um caso específico. Eu oriento você a distância, em qualquer área em que eu trabalho, inclusive no esporte.</p></div>
+      <div class="extra revela" style="--i:1"><h3>Seminários e palestras</h3><p>Sobre cão de assistência, para clínicas, profissionais de saúde e eventos.</p></div>
+      <div class="extra revela" style="--i:2"><h3>Cursos</h3><p>O primeiro está em produção. Me chama e eu te aviso quando sair.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DORES (adestramento) -->
+<section class="secao bege" aria-labelledby="t-dor">
+  <div class="wrap dores">
+    <div>
+      <p class="rotulo revela">Talvez você já tenha ouvido isso</p>
+      <h2 class="titulo revela" id="t-dor" style="--i:1">"Esse cão<br>não tem <span class="vermelho">jeito."</span></h2>
+      <p class="intro revela" style="--i:2">O cão late, avança, puxa, destrói. Alguém olha e diz que ele é difícil. Eu olho de outro jeito: quase sempre falta alguém que entenda o que ele está tentando dizer.</p>
+    </div>
+    <div>
+      <ul class="lista-dor">
+        <li class="revela" style="--i:0"><b>01</b>Late ou avança em outros cães na rua</li>
+        <li class="revela" style="--i:1"><b>02</b>Puxa a guia e o passeio vira briga</li>
+        <li class="revela" style="--i:2"><b>03</b>Fica agitado ou bravo com visitas</li>
+        <li class="revela" style="--i:3"><b>04</b>Destrói a casa quando fica sozinho</li>
+        <li class="revela" style="--i:4"><b>05</b>Filhote sem rotina, xixi em todo lugar</li>
+      </ul>
+      <p class="virada revela">O problema quase nunca é <span class="vermelho">o cão.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- CÃES QUE CUIDAM -->
+<section class="secao claro" aria-labelledby="t-cuidam">
+  <div class="wrap">
+    <p class="rotulo revela">Cão de assistência</p>
+    <h2 class="titulo revela" id="t-cuidam" style="--i:1">Cães que<br><span class="vermelho">cuidam.</span></h2>
+    <div class="prova">
+      <figure class="foto f1 revela" style="--i:0">
+        <img src="img/maggy-interruptor.webp" width="1280" height="1600" loading="lazy" alt="A Maggy, golden que eu preparei para assistência, acendendo a luz com o focinho">
+        <figcaption>A Maggy acendendo a luz</figcaption>
+      </figure>
+      <figure class="foto f2 revela" style="--i:1">
+        <img src="img/maggy-colete.webp" width="1280" height="1600" loading="lazy" alt="A Maggy, de colete, nos bastidores da Virada Inclusiva de Cotia">
+        <figcaption>Maggy, minha cadela de assistência</figcaption>
+      </figure>
+      <div class="txt revela" style="--i:2">
+        <h3>A Maggy é o meu cartão de visita.</h3>
+        <p>Ela busca água na geladeira, pega o remédio na gaveta e acha a bombinha de asma pelo faro. No mercado, ela deita e me espera, tranquila.</p>
+        <p>Em dezembro, ela fez uma demonstração no palco da Virada Inclusiva de Cotia.</p>
+      </div>
+    </div>
+    <div class="casos">
+      <div class="caso revela" style="--i:0">
+        <h3>O caso de que eu mais me orgulho</h3>
+        <p>O Boris foi preparado para avisar a família quando vinha uma crise da criança autista que ele acompanhava. Foi com ele que eu comecei a trabalhar com cão de assistência para TEA.</p>
+      </div>
+      <div class="caso revela" style="--i:1">
+        <h3>O cão da clínica</h3>
+        <p>Eu treino o Caramelo, o golden de uma clínica de terapia. Antes, solto na clínica, ele corria para todo lado. Hoje acompanha as crianças nas sessões e ajuda as crianças a se acostumarem com o fone de ouvido.</p>
+      </div>
+      <div class="caso revela" style="--i:2">
+        <h3>Como começa</h3>
+        <p>Quem conhece a criança é o profissional de saúde. Por isso o terapeuta me diz o que aquele cão precisa fazer, e eu preparo o cão para isso, junto com a família.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPRENSA -->
+<section class="imprensa" aria-labelledby="t-imp">
+  <div class="wrap">
+    <p class="rotulo revela" id="t-imp">Saiu na imprensa</p>
+    <ul>
+      <li class="revela" style="--i:0"><a href="https://g1.globo.com/sp/sao-paulo/sp1/video/legislacao-sobre-cao-guia-exclui-autistas-10360341.ghtml" target="_blank" rel="noopener"><img src="img/imprensa-sp1.webp" width="1200" height="675" loading="lazy" alt="Quadro da reportagem do SP1: golden de colete de assistência na calçada, com a legenda Legislação sobre cão-guia exclui autistas"><b>SP1, TV Globo</b><span>Reportagem sobre cão de assistência para crianças autistas, com o meu trabalho (2022)</span></a></li>
+      <li class="revela" style="--i:1"><a href="https://cotia.sp.gov.br/cotia-promove-virada-inclusiva-com-teatro-sensorial-bale-e-atividades-abertas-a-populacao/" target="_blank" rel="noopener"><img class="print" src="img/imprensa-cotia.webp" width="1200" height="449" loading="lazy" alt="Print da notícia da Prefeitura de Cotia, com o trecho que cita a Meg e o adestrador Julio Russo destacado"><b>Prefeitura de Cotia</b><span>A Maggy (a "Meg" da matéria) na programação da Virada Inclusiva</span></a></li>
+      <li class="revela" style="--i:2"><a href="https://www.revistacircuito.com/cotia-promove-virada-inclusiva-com-teatro-sensorial-bale-e-atividades-abertas-a-populacao/" target="_blank" rel="noopener"><img class="print" src="img/imprensa-circuito.webp" width="1200" height="392" loading="lazy" alt="Print da matéria da Revista Circuito, com o trecho que cita a Meg e o adestrador Julio Russo destacado"><b>Revista Circuito</b><span>Demonstração de cão de assistência para crianças autistas</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="secao escuro" id="metodo" aria-labelledby="t-met">
+  <div class="wrap">
+    <p class="rotulo revela">Como eu trabalho</p>
+    <h2 class="titulo revela" id="t-met" style="--i:1">Primeiro entender.<br><span class="vermelho">Depois treinar.</span></h2>
+    <ol class="passos">
+      <li class="revela" style="--i:0"><span class="n">01</span><h3>A conversa</h3><p>Você me conta o caso pelo WhatsApp. Eu pergunto o que acontece, quando e com quem.</p></li>
+      <li class="revela" style="--i:1"><span class="n">02</span><h3>A confiança</h3><p>Eu conheço o seu cão pessoalmente. Antes do treino, ele precisa confiar em mim.</p></li>
+      <li class="revela" style="--i:2"><span class="n">03</span><h3>O treino</h3><p>Uso método científico, com base na análise do comportamento. Sem agressão. Limite, quando precisa, na menor dose possível.</p></li>
+      <li class="revela" style="--i:3"><span class="n">04</span><h3>A família</h3><p>Eu ensino você a conduzir e passo os exercícios para casa. E você tira as dúvidas comigo pelo WhatsApp.</p></li>
+    </ol>
+    <p class="assinatura revela">Na dose certa. <span class="vermelho">No momento certo.</span></p>
+  </div>
+</section>
+
+<!-- PROTEÇÃO: DO CAMPO PARA CASA -->
+<section class="secao bege" aria-labelledby="t-prot">
+  <div class="wrap faixa-shark">
+    <div>
+      <p class="rotulo revela">Cão de proteção</p>
+      <h2 class="titulo revela" id="t-prot" style="--i:1">Do campo<br>para a <span class="vermelho">sua casa.</span></h2>
+      <figure class="foto podio revela" style="--i:2">
+        <img src="img/russo-shark-podio-brasil-open-2026.webp" width="800" height="1200" loading="lazy" alt="Eu no 1º lugar do Brasil Open 2026, com o troféu erguido e o Shark ao meu lado">
+        <figcaption>1º lugar no Brasil Open 2026, na Cat 2, com o Shark<br><small>Foto: @mfernandezm89</small></figcaption>
+      </figure>
+    </div>
+    <div>
+      <p class="revela" style="--i:1">O Shark compete na Cat 3 do Mondioring, o nível máximo. Lá o cão é avaliado em obediência, saltos e proteção, com barulho, gente e distração de todo lado. Com ele eu fui do Pré à Cat 3 em três anos e somo 8 títulos.</p>
+      <p class="revela" style="--i:2">É esse controle que eu levo para o cão da sua família: um cão que protege quando você manda e para quando você manda.</p>
+      <p class="destaque-linha revela" style="--i:3">Cão de proteção não é cão de ataque.</p>
+      <a class="btn btn--zap js-zap revela" style="--i:4" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20treino%20de%20prote%C3%A7%C3%A3o." target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero saber do treino de proteção.">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-zap"/></svg>
+        Falar sobre proteção
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- QUEM SOU -->
+<section class="secao escuro" id="quem" aria-labelledby="t-quem">
+  <div class="wrap quem">
+    <div class="quem__foto revela">
+      <img src="img/russo-marley-junto.webp" width="800" height="1200" loading="lazy" alt="Eu na calçada com o Marley, golden que estou treinando, sentado ao meu lado e olhando para mim">
+    </div>
+    <div>
+      <p class="rotulo revela">Quem sou eu</p>
+      <h2 class="titulo revela" id="t-quem" style="--i:1">Eu sou<br>o Russo.</h2>
+      <p class="intro revela" style="--i:2">Júlio de Lima Jr. Comecei a adestrar antes da faculdade, ainda com a técnica de puxar pescoço. Nunca gostei. Fui estudar, fiz curso atrás de curso e mudei o jeito de trabalhar.</p>
+      <p class="revela" style="--i:3">Virei engenheiro civil, tive empresa e voltei para o que eu sempre gostei. Desde 2014, os cães são o meu trabalho. Boa parte dos meus casos chega por indicação de clientes e de uma veterinária que me passa os cães reativos.</p>
+      <blockquote class="citacao revela" style="--i:4">"Quanto mais eu aprendo, mais eu sei que pouco eu sei."<cite>Por isso eu continuo estudando</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- PRA QUEM NÃO É -->
+<section class="secao claro" aria-labelledby="t-nao">
+  <div class="wrap">
+    <p class="rotulo revela">Para ser honesto</p>
+    <h2 class="titulo revela" id="t-nao" style="--i:1">Não é<br>para você se…</h2>
+    <div class="nao">
+      <div class="revela" style="--i:0"><b aria-hidden="true">×</b><p>Você não quer fazer a sua parte em casa</p></div>
+      <div class="revela" style="--i:1"><b aria-hidden="true">×</b><p>Você quer um cão de ataque</p></div>
+      <div class="revela" style="--i:2"><b aria-hidden="true">×</b><p>Você quer que o cão obedeça por medo</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DÚVIDAS -->
+<section class="secao claro" id="duvidas" aria-labelledby="t-faq" style="padding-top:0">
+  <div class="wrap">
+    <p class="rotulo revela">Dúvidas</p>
+    <h2 class="titulo revela" id="t-faq" style="--i:1">Antes de<br>me chamar.</h2>
+    <div class="faq">
+      <details class="revela"><summary>Quanto custa?<i aria-hidden="true"></i></summary>
+        <p>Depende do caso. Primeiro eu entendo o seu cão. Depois te passo o caminho certo para ele e o valor, por escrito.</p></details>
+      <details class="revela"><summary>Em quanto tempo o meu cão melhora?<i aria-hidden="true"></i></summary>
+        <p>Nos pacotes, eu defino com você os objetivos e o prazo para alcançar cada um, nos casos mais básicos e específicos, desde que a família siga o que eu passo. Em comportamentos mais complexos, como a reatividade, cada cão tem o seu ritmo, e eu te digo com sinceridade como ele está indo.</p></details>
+      <details class="revela"><summary>Você usa força ou agressão?<i aria-hidden="true"></i></summary>
+        <p>Não. Eu trabalho com método científico, baseado na análise do comportamento. Quando o cão precisa de limite, ele vem na menor dose possível e no momento certo, sempre sem agressão.</p></details>
+      <details class="revela"><summary>Como começa um cão de assistência?<i aria-hidden="true"></i></summary>
+        <p>Pela conversa com a família e com o terapeuta que acompanha a criança. É ele quem diz o que o cão precisa fazer. Pode ser o treino do cão que vocês já têm ou um cão preparado por mim.</p></details>
+      <details class="revela"><summary>Cão de proteção é perigoso para a família?<i aria-hidden="true"></i></summary>
+        <p>O cão bem treinado em proteção é um cão com mais controle, não menos. Antes de qualquer etapa de proteção vem a obediência, e o cão aprende a soltar e a parar no comando.</p></details>
+      <details class="revela"><summary>Atende cão adulto ou só filhote?<i aria-hidden="true"></i></summary>
+        <p>Os dois. Atendo filhote, adulto e cão que já passou por outros treinos. Cada caso é um caso: a gente começa entendendo o seu.</p></details>
+      <details class="revela"><summary>Onde você atende?<i aria-hidden="true"></i></summary>
+        <p>Em São Paulo, com base na Lapa, Zona Oeste. Me conta onde você está e a gente vê o melhor jeito.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="final escuro" aria-labelledby="t-final">
+  <video class="final__video" autoplay muted loop playsinline preload="none" poster="img/russo-marley-junto-loop-poster.webp" aria-hidden="true" tabindex="-1">
+    <source src="img/russo-marley-junto-loop.webm" type="video/webm">
+    <source src="img/russo-marley-junto-loop.mp4" type="video/mp4">
+  </video>
+  <button class="pausa" type="button" aria-label="Pausar o vídeo do fundo" aria-pressed="false"><span aria-hidden="true">❚❚</span></button>
+  <div class="wrap">
+    <p class="rotulo revela">O primeiro passo</p>
+    <h2 class="titulo revela" id="t-final" style="--i:1">Me conta<br>o caso do<br><span class="vermelho">seu cão.</span></h2>
+    <p class="revela" style="--i:2">Me manda uma mensagem dizendo a raça, a idade e o que está acontecendo. Eu mesmo respondo.</p>
+    <a class="btn btn--zap js-zap revela" style="--i:3" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-origem="final">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-zap"/></svg>
+      Chamar no WhatsApp
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/k9-pets-club.webp" alt="K9 Pet's Club" width="56" height="56" loading="lazy"><span>RUSSO</span></a>
+    <span>Adestramento, cão de assistência e proteção · São Paulo</span>
+    <span>K9 Pet's Club · Rua Marco Aurélio, 211, Vila Romana, São Paulo</span>
+    <span><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener">Instagram @russo.k9pets</a> · <a class="js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-origem="rodape">WhatsApp</a></span>
+    <span>© 2026 Julio Russo · K9 Pet's Club</span>
+  </div>
+</footer>
+
+<a class="btn btn--zap zap-fixo js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-origem="fixo" aria-label="Falar comigo no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-zap"/></svg>
+  Me conta o caso do seu cão
+</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-zap" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+
+<script>
+(() => {
+
+  const vid=document.querySelector('.final__video'), pb=document.querySelector('.pausa');
+  if(vid&&pb){pb.addEventListener('click',()=>{const p=!vid.paused; if(p){vid.pause()}else{vid.play()} pb.setAttribute('aria-pressed',p); pb.setAttribute('aria-label',p?'Tocar o vídeo do fundo':'Pausar o vídeo do fundo'); pb.firstElementChild.textContent=p?'▶':'❚❚';});}
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- capa: a entrada começa quando a página carrega ---- */
+  const capa = document.getElementById('capa');
+  requestAnimationFrame(() => setTimeout(() => capa.classList.add('pronta'), 120));
+
+  /* ---- capa: as camadas seguem o mouse (o elemento interativo) ---- */
+  const camadas = [...capa.querySelectorAll('[data-prof]')];
+  const forca = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--parallax')) || 18;
+  if (!calmo && matchMedia('(pointer:fine)').matches) {
+    let alvoX = 0, alvoY = 0, x = 0, y = 0, rodando = false;
+    const passo = () => {
+      x += (alvoX - x) * .08; y += (alvoY - y) * .08;
+      camadas.forEach(c => { const p = parseFloat(c.dataset.prof); c.style.transform = `translate3d(${x*forca*p}px,${y*forca*p}px,0)`; });
+      rodando = Math.abs(alvoX - x) > .001 || Math.abs(alvoY - y) > .001;
+      if (rodando) requestAnimationFrame(passo);
+    };
+    capa.addEventListener('pointermove', e => {
+      const r = capa.getBoundingClientRect();
+      alvoX = (e.clientX - r.left) / r.width - .5; alvoY = (e.clientY - r.top) / r.height - .5;
+      if (!rodando) { rodando = true; requestAnimationFrame(passo); }
+    });
+  }
+
+  /* ---- revelar ao rolar ---- */
+  const conta = el => {
+    const fim = +el.dataset.conta, ini = fim > 1000 ? fim - 40 : 0, t0 = performance.now(), dur = 1400;
+    const f = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(ini + (fim - ini) * e); if (k < 1) requestAnimationFrame(f); };
+    requestAnimationFrame(f);
+  };
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('is-in');
+    if (!calmo) e.target.querySelectorAll('[data-conta]').forEach(conta);
+    obs.unobserve(e.target);
+  }), { rootMargin: '0px 0px -10% 0px', threshold: .12 });
+  document.querySelectorAll('.revela').forEach(el => obs.observe(el));
+
+  /* ---- topo com fundo depois de rolar; botão fixo do celular aparece depois da capa ---- */
+  const topo = document.getElementById('topo'), fixo = document.querySelector('.zap-fixo');
+  const aoRolar = () => {
+    topo.classList.toggle('rolou', scrollY > 40);
+    const ver = scrollY > 120 && innerHeight + scrollY < document.body.scrollHeight - 260; fixo.classList.toggle('mostra', ver); fixo.toggleAttribute('inert', !ver);
+  };
+  addEventListener('scroll', aoRolar, { passive: true }); aoRolar();
+})();
+</script>
+</body>
+</html>
