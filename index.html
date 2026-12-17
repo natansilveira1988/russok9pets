@@ -15,12 +15,16 @@
 <meta property="og:image" content="https://russok9pets.com.br/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Russo · K9 Pet's Club","description":"Adestramento de cães em São Paulo: cão de companhia, cão de assistência e cão de proteção.","url":"https://russok9pets.com.br/","image":"https://russok9pets.com.br/img/og.jpg","telephone":"+55 11 94714-2053","address":{"@type":"PostalAddress","streetAddress":"Rua Marco Aurélio, 211","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"areaServed":"São Paulo","founder":{"@type":"Person","name":"Júlio de Lima Jr"},"sameAs":["https://www.instagram.com/russo.k9pets/"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Russo · K9 Pet's Club","alternateName":["Russo Adestrador","Júlio Russo","K9 Pet's Club"],"description":"Adestramento de cães em São Paulo: cão de companhia, cão de assistência e cão de proteção.","url":"https://russok9pets.com.br/","image":"https://russok9pets.com.br/img/og.jpg","telephone":"+55 11 94714-2053","address":{"@type":"PostalAddress","streetAddress":"Rua Marco Aurélio, 211","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"areaServed":[{"@type":"City","name":"São Paulo"},{"@type":"Place","name":"Zona Oeste de São Paulo"}],"knowsAbout":["adestramento de cães","comportamento canino","reatividade","cão de assistência","cão de proteção","Mondioring","obediência"],"founder":{"@type":"Person","name":"Júlio de Lima Jr","alternateName":"Russo","jobTitle":"Adestrador de cães","award":"Bicampeão nacional de Mondioring"},"sameAs":["https://www.instagram.com/russo.k9pets/"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quanto custa?","acceptedAnswer":{"@type":"Answer","text":"Depende do caso. Primeiro eu entendo o seu cão. Depois te passo o caminho certo para ele e o valor, por escrito."}},{"@type":"Question","name":"Em quanto tempo o meu cão melhora?","acceptedAnswer":{"@type":"Answer","text":"No programa de acompanhamento, eu defino com você os objetivos e o prazo para alcançar cada um, nos casos mais básicos e específicos, desde que a família siga o que eu passo. Em comportamentos mais complexos, como a reatividade, cada cão tem o seu ritmo, e eu te digo com sinceridade como ele está indo."}},{"@type":"Question","name":"Você usa força ou agressão?","acceptedAnswer":{"@type":"Answer","text":"Não. Eu trabalho com método científico, baseado na análise do comportamento. Quando o cão precisa de limite, ele vem na menor dose possível e no momento certo, sempre sem agressão."}},{"@type":"Question","name":"Como começa um cão de assistência?","acceptedAnswer":{"@type":"Answer","text":"Pela conversa com a família e com o terapeuta que acompanha a criança. É ele quem diz o que o cão precisa fazer. Pode ser o treino do cão que vocês já têm ou um cão preparado por mim."}},{"@type":"Question","name":"Cão de proteção é perigoso para a família?","acceptedAnswer":{"@type":"Answer","text":"O cão bem treinado em proteção é um cão com mais controle, não menos. Antes de qualquer etapa de proteção vem a obediência, e o cão aprende a soltar e a parar no comando."}},{"@type":"Question","name":"Qual a diferença entre hospedagem e internato?","acceptedAnswer":{"@type":"Answer","text":"Na hospedagem, o cão fica hospedado e o foco não é o treino. Ela é só para meus alunos. No internato, ele fica comigo por um período combinado, em geral 30 dias, para treinar todo dia, e volta com a entrega técnica para a família."}},{"@type":"Question","name":"Você atende a distância?","acceptedAnswer":{"@type":"Answer","text":"Sim, pela mentoria. Eu oriento você a distância, em qualquer área em que trabalho. Quando dá, prefiro o programa de acompanhamento, que é presencial e mais de perto."}},{"@type":"Question","name":"Atende cão adulto ou só filhote?","acceptedAnswer":{"@type":"Answer","text":"Os dois. Atendo filhote, adulto e cão que já passou por outros treinos. Cada caso é um caso: a gente começa entendendo o seu."}},{"@type":"Question","name":"Onde você atende?","acceptedAnswer":{"@type":"Answer","text":"Em São Paulo, com base na Lapa, Zona Oeste. Me conta onde você está e a gente vê o melhor jeito."}}]}
 </script>
 <meta name="theme-color" content="#0B0B0B">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="img/k9-pets-club.webp" type="image/webp">
 <link rel="apple-touch-icon" href="img/k9-pets-club.webp">
+<!-- medição Umami: entra aqui quando houver o ID do site -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -298,6 +302,27 @@ p{margin:0 0 1em}
 
 .imprensa a img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:18px;background:#fff}
 .imprensa a img.print{object-fit:contain;padding:10px;aspect-ratio:2.7/1}
+
+
+/* ---------- menu do celular ---------- */
+.menu-btn{display:none;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(243,235,221,.4);background:none;color:var(--creme);cursor:pointer;padding:0}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform var(--dur-s) var(--ease),background var(--dur-s)}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-aberto .menu-btn span{background:transparent}
+.menu-aberto .menu-btn span::before{transform:translateY(6px) rotate(45deg)}
+.menu-aberto .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
+.painel{position:fixed;inset:0;z-index:49;background:var(--preto);display:flex;flex-direction:column;padding:96px var(--margem) 32px;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity var(--dur-s) var(--ease),visibility 0s linear var(--dur-s)}
+.menu-aberto .painel{opacity:1;visibility:visible;transition:opacity var(--dur-s) var(--ease)}
+.painel ul{list-style:none;margin:0 0 28px;padding:0}
+.painel li a{display:block;padding:14px 0;border-bottom:1px solid rgba(243,235,221,.14);font:400 34px/1 var(--f-titulo);text-transform:uppercase;color:var(--creme);text-decoration:none}
+.painel li a:hover,.painel li a:focus-visible{color:var(--destaque)}
+.painel .btn{align-self:stretch;justify-content:center}
+.painel__ig{margin-top:18px;font:600 16px/1 var(--f-apoio);letter-spacing:.08em;text-transform:uppercase;color:var(--caramelo);text-decoration:none;align-self:center;padding:12px}
+.menu-aberto{overflow:hidden}
+.menu-aberto .topo{background:var(--preto)}
+.menu-aberto .zap-fixo{opacity:0!important;visibility:hidden!important}
+@media (max-width:1024px){.menu-btn{display:grid}}
 
 /* ---------- revelar ao rolar ---------- */
 .js .revela{opacity:0;transform:translateY(28px)}
@@ -587,11 +612,31 @@ p{margin:0 0 1em}
       </ul>
     </nav>
     <div class="topo__acoes">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="painel" aria-label="Abrir o menu"><span></span></button>
       <a class="ig-icone" href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener" aria-label="Meu Instagram, @russo.k9pets (abre em nova aba)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-insta"/></svg></a>
       <a class="btn btn--zap js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-origem="topo">WhatsApp</a>
     </div>
   </div>
 </header>
+
+<div class="painel" id="painel" inert>
+  <nav aria-label="Menu">
+    <ul>
+      <li><a href="#frentes">Serviços</a></li>
+      <li><a href="#formatos">Programa e internato</a></li>
+      <li><a href="#cuidam">Assistência</a></li>
+      <li><a href="#esporte">Proteção e esporte</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#quem">Quem sou</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn--zap js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-origem="menu">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-zap"/></svg>
+    Me conta o caso do seu cão
+  </a>
+  <a class="painel__ig" href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener">@russo.k9pets no Instagram</a>
+</div>
 
 <main id="inicio" tabindex="-1">
 
@@ -1061,6 +1106,35 @@ p{margin:0 0 1em}
     obs.unobserve(e.target);
   }), { rootMargin: '0px 0px -10% 0px', threshold: .12 });
   document.querySelectorAll('.revela').forEach(el => obs.observe(el));
+
+
+  /* ---- menu do celular ---- */
+  const mBtn = document.querySelector('.menu-btn'), painel = document.getElementById('painel');
+  const menu = abrir => {
+    document.documentElement.classList.toggle('menu-aberto', abrir);
+    mBtn.setAttribute('aria-expanded', abrir); mBtn.setAttribute('aria-label', abrir ? 'Fechar o menu' : 'Abrir o menu');
+    painel.toggleAttribute('inert', !abrir);
+    document.querySelectorAll('main,footer,.zap-fixo').forEach(el => el.toggleAttribute('inert', abrir));
+    if (abrir) painel.querySelector('a').focus();
+  };
+  mBtn.addEventListener('click', () => menu(mBtn.getAttribute('aria-expanded') !== 'true'));
+  painel.addEventListener('click', e => { if (e.target.closest('a')) menu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && mBtn.getAttribute('aria-expanded') === 'true') { menu(false); mBtn.focus(); } });
+  matchMedia('(min-width:1025px)').addEventListener('change', e => { if (e.matches) menu(false); });
+
+  /* ---- medição (Umami: sem cookie) ---- */
+  const secao = el => { const o = el.closest('[data-origem]'); if (o) return o.dataset.origem; const s = el.closest('#formatos,#painel,section,header,footer'); if (!s) return 'pagina'; return s.id || (s.getAttribute('aria-labelledby') || '').replace('t-', '') || s.tagName.toLowerCase(); };
+  const medir = (nome, dados) => { try { window.umami && umami.track(nome, dados); } catch (_) {} };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]'); if (!a) return;
+    const h = a.href;
+    if (h.includes('wa.me/')) medir('Clique WhatsApp', { origem: secao(a) });
+    else if (h.includes('instagram.com')) medir('Clique Instagram', { origem: secao(a) });
+    else if (a.host && a.host !== location.host) medir('Clique link externo', { origem: secao(a), destino: a.host });
+  });
+  /* quais partes da página a pessoa viu (uma vez por visita) */
+  const vistas = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; medir('Viu seção', { secao: e.target.id }); vistas.unobserve(e.target); }), { threshold: .3 });
+  ['frentes','formatos','cuidam','esporte','avaliacoes','quem','duvidas','instagram'].forEach(id => { const el = document.getElementById(id); if (el) vistas.observe(el); });
 
   /* ---- topo com fundo depois de rolar; botão fixo do celular aparece depois da capa ---- */
   const topo = document.getElementById('topo'), fixo = document.querySelector('.zap-fixo');
