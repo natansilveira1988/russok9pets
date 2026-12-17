@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Russo · Adestrador em São Paulo: companhia, assistência e proteção</title>
-<meta name="description" content="Russo, adestrador em São Paulo desde 2014: cão de companhia, de assistência e de proteção, sem agressão. Aulas, internato e mentoria. Fale no WhatsApp.">
+<meta name="description" content="Russo, adestrador em São Paulo desde 2014: cão de companhia, de assistência e de proteção, sem agressão. Programa de acompanhamento, internato e mentoria. Fale no WhatsApp.">
 <link rel="canonical" href="https://russok9pets.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -470,8 +470,6 @@ p{margin:0 0 1em}
 .estrutura__f0,.estrutura__f1,.estrutura__f2{aspect-ratio:3/4;margin:0}
 .estrutura__f0 img{object-position:50% 60%}
 .estrutura__f1 img{object-position:30% 50%}
-.estrutura__van{margin:2px 0 16px;aspect-ratio:900/659;max-width:200px}
-.estrutura__van figcaption,.estrutura__van::after{display:none}
 .selo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:24px 0 0;font:600 16px/1 var(--f-apoio);letter-spacing:.1em;text-transform:uppercase}
 .selo b{font:400 28px/1 var(--f-titulo);letter-spacing:.01em}
 .selo > span:last-child{color:#5f5a53}
@@ -493,6 +491,68 @@ p{margin:0 0 1em}
 .aval__btn{margin-top:32px}
 @media (max-width:1024px){.estrutura{grid-template-columns:1fr 1fr 1fr}.estrutura__txt{grid-column:1 / -1}.aval{grid-template-columns:1fr 1fr}.aval__card--destaque{grid-column:1 / -1;grid-row:auto}}
 @media (max-width:640px){.estrutura{gap:12px;grid-template-columns:1fr 1fr}.estrutura__f0{grid-column:1 / -1;aspect-ratio:4/5}.estrutura__f1,.estrutura__f2{aspect-ratio:4/5}.aval{grid-template-columns:1fr}.aval__btn{width:100%;justify-content:center}}
+
+
+/* ---------- v3: programa, estrutura, imprensa, avaliações ---------- */
+.formatos__grade{grid-template-columns:repeat(2,1fr)}
+.formato--principal{grid-column:1 / -1;background:var(--preto);color:var(--creme);border-color:var(--preto);padding:34px 34px 30px}
+.formato--principal h4{font-size:clamp(32px,3.4vw,48px)}
+.formato--principal p{color:rgba(243,235,221,.9)}
+.formato__tag--principal{background:var(--destaque)}
+.programa__lead{font-size:18px!important;max-width:62ch}
+.programa__rotulo{margin:22px 0 12px!important;font:700 13px/1 var(--f-apoio);letter-spacing:.14em;text-transform:uppercase;color:var(--caramelo)!important}
+.programa{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.programa li{display:flex;gap:12px;align-items:flex-start;background:var(--preto-2);border:1px solid rgba(243,235,221,.14);border-radius:16px;padding:16px}
+.programa__n{flex:none;font:400 26px/1 var(--f-titulo);color:var(--destaque);min-width:32px}
+.programa p{margin:0!important;font-size:16px;line-height:1.45}
+.programa b{color:var(--creme)}
+.estrutura{display:block}
+.estrutura__txt{max-width:720px}
+.estrutura__fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px;max-width:820px}
+.estrutura__fotos .foto{aspect-ratio:1/1;margin:0}
+.estrutura__fotos .foto figcaption{font-size:12px;left:12px;bottom:10px}
+.extra .btn{align-self:flex-start}
+.imprensa .imp-card{border:1px solid rgba(243,235,221,.18);border-radius:18px;padding:18px;display:grid;grid-template-columns:44% 1fr;gap:20px;align-items:start}
+.imprensa .imp-card a{border:0;padding:0;border-radius:0;min-height:0}
+.imprensa .imp-card__img{display:block}
+.imprensa .imp-card__img img{aspect-ratio:auto;height:auto;margin:0;border-radius:12px;object-fit:cover}
+.imprensa .imp-card__img--ig img{border:6px solid #fff;border-radius:16px}
+.imprensa .imp-card--materia .imp-card__img img{box-shadow:0 0 0 1px rgba(243,235,221,.25)}
+.imp-card__txt{display:flex;flex-direction:column;gap:8px}
+.imprensa .imp-card__txt b{margin:0}
+.imprensa .imp-card__fonte{font:600 12px/1.3 var(--f-apoio);letter-spacing:.12em;text-transform:uppercase;color:var(--caramelo)}
+.imprensa .imp-card__cita{font-style:italic;border-left:3px solid var(--destaque);padding-left:12px}
+.imprensa a.imp-card__link{display:inline-flex;align-items:center;min-height:44px;color:var(--creme);font:700 13px/1.2 var(--f-apoio);letter-spacing:.12em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px}
+.imprensa .imp-card small{font-size:12px;color:rgba(243,235,221,.55)}
+.aval{grid-template-columns:repeat(6,1fr)}
+.aval__card{grid-column:span 2;background:#fff;border:1px solid rgba(11,11,11,.1);justify-content:flex-start;gap:12px;padding:22px}
+.aval__card:nth-child(4){grid-column:2 / 4}
+.aval__card:nth-child(5){grid-column:4 / 6}
+.aval__card figcaption{text-transform:none;letter-spacing:0;font:400 14px/1.25 var(--f-apoio);gap:12px;flex-wrap:nowrap}
+.aval__ini{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#8a2a12;color:#fff;font:600 18px/1 var(--f-apoio)}
+.aval__card:nth-child(2n) .aval__ini{background:#2f5d50}
+.aval__card:nth-child(3n) .aval__ini{background:#5b4a8a}
+.aval__quem{display:flex;flex-direction:column;gap:2px;color:#5f5a53}
+.aval__quem b{font-size:16px;font-weight:600}
+.aval__card .estrelas svg{width:16px;height:16px}
+.aval__card p{font-size:16px}
+@media (max-width:1024px){
+  .programa{grid-template-columns:1fr 1fr}
+  .estrutura__fotos{grid-template-columns:repeat(4,1fr)}
+  .imprensa .imp-card{grid-template-columns:40% 1fr}
+  .aval{grid-template-columns:1fr 1fr}
+  .aval__card,.aval__card:nth-child(4),.aval__card:nth-child(5){grid-column:auto}
+}
+@media (max-width:640px){
+  .formatos__grade{grid-template-columns:1fr}
+  .formato--principal{padding:26px 20px 22px}
+  .programa{grid-template-columns:1fr}
+  .estrutura__fotos{grid-template-columns:1fr 1fr;gap:10px}
+  .imprensa .imp-card{grid-template-columns:1fr}
+  .imprensa .imp-card__img img{max-height:360px;width:auto;max-width:100%}
+  .extra--foto img.extra__img--alta{height:auto;aspect-ratio:4/5;max-width:240px;object-position:50% 50%}
+  .aval{grid-template-columns:1fr}
+}
 
 /* ---------- sem movimento para quem pediu ---------- */
 @media (prefers-reduced-motion:reduce){
@@ -604,7 +664,7 @@ p{margin:0 0 1em}
         <h3>Cão de companhia</h3>
         <p class="frente__lead">Convivência e comportamento: filhote, adulto ou reativo. Eu ensino a família a manter o que o cão aprendeu.</p>
         <ul>
-          <li>Aulas presenciais</li>
+          <li>Programa de acompanhamento, com aula presencial e vídeos do treino de segunda a sexta</li>
           <li>Exercícios para fazer em casa</li>
           <li>Dúvidas pelo WhatsApp</li>
           <li>Objetivos e prazo combinados com você nos casos básicos e específicos</li>
@@ -638,11 +698,11 @@ p{margin:0 0 1em}
     </div>
 
     <div class="formatos" id="formatos">
-      <h3 class="subtitulo revela">Aula, internato <span class="vermelho">ou hospedagem?</span></h3>
+      <h3 class="subtitulo revela">Programa, internato <span class="vermelho">ou hospedagem?</span></h3>
       <div class="formatos__grade">
-        <div class="formato revela" style="--i:0"><span class="formato__tag">Treino com a família</span><h4>Pacote de aulas</h4><p>Eu vou até você e treino o cão junto com a família. Entre uma aula e outra, você pratica em casa.</p></div>
-        <div class="formato revela" style="--i:1"><span class="formato__tag">Treino todo dia</span><h4>Internato</h4><p>O cão fica comigo 30 dias, com treinos curtos várias vezes ao dia. No fim, faço a entrega técnica: ensino a família a manter o que ele aprendeu.</p><p>Em cão reativo, começo com algumas aulas, para ele confiar em mim antes.</p></div>
-        <div class="formato formato--hotel revela" style="--i:2"><span class="formato__tag">Sem treino</span><h4>Hospedagem</h4><p>O cão fica hospedado no K9 Pet's Club, com banho e tosa no mesmo espaço.</p><p><strong>Hospedagem não é treino</strong>, e é só para cães que já são meus alunos.</p></div>
+        <div class="formato formato--principal revela" style="--i:0"><span class="formato__tag formato__tag--principal">O principal</span><h4>Programa de acompanhamento</h4><p class="programa__lead">Não é aula solta. É um programa com objetivos combinados desde o primeiro dia e, nos casos mais básicos e específicos, com prazo também. Você sabe onde quer chegar com o seu cão, e seguindo o combinado a gente caminha junto até lá. Quem treina todo dia é você, e eu acompanho cada passo.</p><p class="programa__rotulo">O que inclui</p><ol class="programa"><li><span class="programa__n" aria-hidden="true">01</span><p><b>Aulas presenciais:</b> corrijo o que está sendo feito no treino e no manejo, e passo o treino da semana seguinte.</p></li><li><span class="programa__n" aria-hidden="true">02</span><p><b>Tarefas de casa:</b> o treino de todo dia, de obediência e de comportamento.</p></li><li><span class="programa__n" aria-hidden="true">03</span><p><b>5 vídeos por semana:</b> de segunda a sexta, você me manda o vídeo do treino, e eu analiso e ajusto.</p></li><li><span class="programa__n" aria-hidden="true">04</span><p><b>Plantão de dúvidas</b> no WhatsApp.</p></li><li><span class="programa__n" aria-hidden="true">05</span><p><b>Grupo</b> com material, sugestões e orientações.</p></li><li><span class="programa__n" aria-hidden="true">06</span><p><b>Manejo</b> comportamental, ambiental e alimentar, ajustado à sua casa e ao seu cão.</p></li></ol></div>
+        <div class="formato revela" style="--i:1"><span class="formato__tag">Treino todo dia</span><h4>Internato</h4><p>Os mesmos pilares do programa, de forma mais intensa: o cão fica comigo, em geral 30 dias, e treina todo dia. No fim, faço a entrega técnica: ensino a família a conduzir o que ele aprendeu e dou suporte na adaptação.</p><p>Em cão reativo, começo com algumas aulas, para ele confiar em mim antes.</p></div>
+        <div class="formato formato--hotel revela" style="--i:2"><span class="formato__tag">Só para alunos</span><h4>Hospedagem</h4><p>O cão fica hospedado no K9 Pet's Club, com banho e tosa no mesmo espaço.</p><p><strong>Hospedagem não substitui o programa de treino</strong>, e é só para cães que já são meus alunos.</p></div>
       </div>
       <p class="formatos__zap revela">Não sabe qual formato serve para o seu cão? <a class="js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20saber%20qual%20formato%20serve%20para%20o%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero saber qual formato serve para o meu cão.">Me chama no WhatsApp</a> e eu te digo.</p>
     </div>
@@ -652,16 +712,18 @@ p{margin:0 0 1em}
         <h3 class="subtitulo">A <span class="vermelho">estrutura</span></h3>
         <p>Meu espaço é o K9 Pet's Club, na Vila Romana, com recepção e área de banho e tosa.</p>
         <p>Tenho estrutura de apoio: uma van de trabalho com caixas de transporte e todo o material de treino e de proteção, para quando é necessário buscar ou levar o cão.</p>
-        <figure class="foto estrutura__van"><img src="img/v2/estrutura-van.webp" width="900" height="659" loading="lazy" decoding="async" alt="A van branca de trabalho, com o logo do Russo K9 Pet's Club, o WhatsApp (11) 94714-2053 e o Instagram russo.k9pets"><figcaption>A van de apoio</figcaption></figure>
         <p class="estrutura__end">Rua Marco Aurélio, 211, Vila Romana, São Paulo/SP</p>
       </div>
-      <figure class="foto estrutura__f0 revela" style="--i:1"><img src="img/v2/estrutura-fachada.webp" width="760" height="995" loading="lazy" decoding="async" alt="A fachada do K9 Pet's Club, na Rua Marco Aurélio, 211, Vila Romana"><figcaption>A fachada</figcaption></figure>
-      <figure class="foto estrutura__f1 revela" style="--i:2"><img src="img/v2/k9-recepcao.webp" width="900" height="890" loading="lazy" decoding="async" alt="A recepção do K9 Pet's Club, com o balcão de patinhas e o logo, e um cão branco de blusa vermelha sentado numa cadeira"><figcaption>A recepção do K9 Pet's Club</figcaption></figure>
-      <figure class="foto estrutura__f2 revela" style="--i:3"><img src="img/v2/k9-banho-e-tosa.webp" width="698" height="951" loading="lazy" decoding="async" alt="A sala de banho e tosa do K9 Pet's Club, com mesas de tosa e secadores"><figcaption>Banho e tosa</figcaption></figure>
+      <div class="estrutura__fotos">
+        <figure class="foto revela" style="--i:0"><img src="img/v2/estrutura-fachada.webp" width="760" height="995" loading="lazy" decoding="async" alt="A fachada do K9 Pet's Club, na Rua Marco Aurélio, 211, Vila Romana" style="object-position:50% 60%"><figcaption>A fachada</figcaption></figure>
+        <figure class="foto revela" style="--i:1"><img src="img/v2/k9-recepcao.webp" width="900" height="890" loading="lazy" decoding="async" alt="A recepção do K9 Pet's Club, com o balcão de patinhas e o logo, e um cão branco de blusa vermelha sentado numa cadeira" style="object-position:30% 50%"><figcaption>A recepção</figcaption></figure>
+        <figure class="foto revela" style="--i:2"><img src="img/v2/k9-banho-e-tosa.webp" width="698" height="951" loading="lazy" decoding="async" alt="A sala de banho e tosa do K9 Pet's Club, com mesas de tosa e secadores"><figcaption>Banho e tosa</figcaption></figure>
+        <figure class="foto revela" style="--i:3"><img src="img/v2/estrutura-van.webp" width="900" height="659" loading="lazy" decoding="async" alt="A van branca de trabalho, com o logo do Russo K9 Pet's Club, o WhatsApp (11) 94714-2053 e o Instagram russo.k9pets" style="object-position:45% 50%"><figcaption>A van de apoio</figcaption></figure>
+      </div>
     </div>
 
     <div class="extras">
-      <div class="extra revela" style="--i:0"><h3>Mentoria</h3><p>Para quem mora longe, não pode ter aula presencial ou tem um caso específico. Eu oriento você a distância, em qualquer área em que trabalho, inclusive no esporte.</p></div>
+      <div class="extra revela" style="--i:0"><h3>Mentoria</h3><p>Para quem mora longe, não pode ter aula presencial ou tem um caso específico. Analiso o seu caso e monto um planejamento sob medida. Você me manda vídeos regulares, do treino, do comportamento ou do dia a dia, e eu acompanho: corrijo o que você está fazendo, passo o material para estudar e oriento no ambiente, no comportamento, na obediência e, se for o caso, na proteção ou no esporte.</p><a class="btn btn--linha js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20saber%20da%20mentoria." target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero saber da mentoria.">Falar sobre mentoria</a></div>
       <div class="extra extra--foto revela" style="--i:1">
         <img src="img/v2/p-faro-malinois-farejando.webp" width="480" height="600" loading="lazy" decoding="async" alt="Pastor belga malinois com o focinho no chão, farejando durante um treino de faro">
         <div>
@@ -671,8 +733,8 @@ p{margin:0 0 1em}
         </div>
       </div>
       <div class="extra extra--foto revela" style="--i:2">
-        <img src="img/v2/p-palestra-demonstracao-maggy-aplausos.webp" width="479" height="600" loading="lazy" decoding="async" alt="Eu numa demonstração de cão de assistência num plenário, com a Maggy olhando para mim e o público aplaudindo">
-        <div><h3>Seminários e palestras</h3><p>Sobre cão de assistência, para clínicas, profissionais de saúde e eventos.</p></div>
+        <img class="extra__img--alta" src="img/v2/p-palestra-palco-cotia-maggy.webp" width="640" height="800" loading="lazy" decoding="async" alt="Eu e a Maggy, de colete, no palco do Teatro Municipal de Cotia, na Virada Inclusiva de 2026">
+        <div><h3>Seminários e palestras</h3><p>Falo sobre o meu trabalho, do adestramento ao esporte, e principalmente sobre cão de assistência, com demonstração ao vivo. Para empresas, escolas, clínicas, profissionais de saúde e eventos. Tem interesse? Me chama: a gente define o assunto e o público, eu monto a apresentação e acertamos os detalhes.</p><a class="btn btn--linha js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20chamar%20para%20uma%20palestra." target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero te chamar para uma palestra.">Chamar para uma palestra</a></div>
       </div>
       <div class="extra revela" style="--i:3"><h3>Cursos</h3><p>O primeiro está em produção. Me chama e eu te aviso quando sair.</p></div>
     </div>
@@ -712,7 +774,7 @@ p{margin:0 0 1em}
       </figure>
       <figure class="foto f2 revela" style="--i:1">
         <img src="img/maggy-colete-720.webp" width="720" height="900" loading="lazy" alt="A Maggy, de colete, nos bastidores da Virada Inclusiva de Cotia">
-        <figcaption>Maggy, minha cadela de assistência</figcaption>
+        <figcaption>Maggy, minha golden de assistência</figcaption>
       </figure>
       <div class="txt revela" style="--i:2">
         <h3>A Maggy é o meu cartão de visita.</h3>
@@ -745,8 +807,17 @@ p{margin:0 0 1em}
       <li class="imp-sp1 revela" style="--i:0"><a href="https://g1.globo.com/sp/sao-paulo/sp1/video/legislacao-sobre-cao-guia-exclui-autistas-10360341.ghtml" target="_blank" rel="noopener">
         <span class="imp-sp1__fotos"><img src="img/imprensa-sp1-russo.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Eu, de colete verde e vermelho, treinando um golden com a tutora, na reportagem do SP1"><img src="img/imprensa-sp1-entrevista.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Eu dando entrevista ao SP1, de máscara, em 2022"></span>
         <span class="imp-sp1__txt"><b>SP1, TV Globo, 2022</b><span>Reportagem sobre cão de assistência para crianças autistas, com o meu trabalho. Imagens: reprodução TV Globo.</span><span class="imp-sp1__ver">Ver a reportagem no g1</span></span></a></li>
-      <li class="revela" style="--i:1"><a href="https://cotia.sp.gov.br/cotia-promove-virada-inclusiva-com-teatro-sensorial-bale-e-atividades-abertas-a-populacao/" target="_blank" rel="noopener"><img class="print" src="img/imprensa-cotia.webp" width="1200" height="449" loading="lazy" alt="Print da notícia da Prefeitura de Cotia, com o trecho que cita a Meg e o adestrador Julio Russo destacado"><b>Prefeitura de Cotia</b><span>A Maggy (a "Meg" da matéria) na programação da Virada Inclusiva</span></a></li>
-      <li class="revela" style="--i:2"><a href="https://www.revistacircuito.com/cotia-promove-virada-inclusiva-com-teatro-sensorial-bale-e-atividades-abertas-a-populacao/" target="_blank" rel="noopener"><img class="print" src="img/imprensa-circuito.webp" width="1200" height="392" loading="lazy" alt="Print da matéria da Revista Circuito, com o trecho que cita a Meg e o adestrador Julio Russo destacado"><b>Revista Circuito</b><span>Demonstração de cão de assistência para crianças autistas</span></a></li>
+      <li class="imp-card revela" style="--i:1">
+        <a class="imp-card__img imp-card__img--ig" href="https://www.instagram.com/reel/Dgnl4lgR3WI/" target="_blank" rel="noopener"><img src="img/imprensa-cotia-ig.webp" width="560" height="761" loading="lazy" decoding="async" alt="Print do post da Prefeitura de Cotia no Instagram com a programação da Virada Inclusiva, que termina com: Demonstração com Meg, cão de assistência"></a>
+        <div class="imp-card__txt"><b>Prefeitura de Cotia</b><span class="imp-card__fonte">no Instagram, @prefeituradecotia</span><span>Na programação oficial da Virada Inclusiva: "Demonstração com Meg, cão de assistência". A Meg é a Maggy.</span>
+        <a class="imp-card__link" href="https://www.instagram.com/reel/Dgnl4lgR3WI/" target="_blank" rel="noopener">Ver no Instagram da Prefeitura</a>
+        <a class="imp-card__link" href="https://cotia.sp.gov.br/cotia-promove-virada-inclusiva-com-teatro-sensorial-bale-e-atividades-abertas-a-populacao/" target="_blank" rel="noopener">Ler a notícia no site</a>
+        <small>Imagem: reprodução @prefeituradecotia</small></div></li>
+      <li class="imp-card imp-card--materia revela" style="--i:2">
+        <a class="imp-card__img" href="https://www.revistacircuito.com/cotia-promove-virada-inclusiva-com-teatro-sensorial-bale-e-atividades-abertas-a-populacao/" target="_blank" rel="noopener"><img src="img/imprensa-circuito-pagina.webp" width="600" height="650" loading="lazy" decoding="async" alt="Print da matéria da Revista Circuito, com o título Cotia promove Virada Inclusiva com teatro sensorial, balé e atividades abertas à população e a foto do Teatro Municipal"></a>
+        <div class="imp-card__txt"><b>Revista Circuito</b><span class="imp-card__fonte">matéria de 28/11/2026</span><span class="imp-card__cita">"Meg, uma Golden Retriever treinada como cão de assistência. Ao lado do adestrador Julio Russo…"</span>
+        <a class="imp-card__link" href="https://www.revistacircuito.com/cotia-promove-virada-inclusiva-com-teatro-sensorial-bale-e-atividades-abertas-a-populacao/" target="_blank" rel="noopener">Ler a matéria</a>
+        <small>Imagem: reprodução Revista Circuito</small></div></li>
     </ul>
   </div>
 </section>
@@ -811,7 +882,7 @@ p{margin:0 0 1em}
       <li class="marco revela" style="--i:2"><img src="img/v2/p-shark-podio-pre-mondio-cassino-2023.webp" width="480" height="516" loading="lazy" decoding="async" alt="Eu no 2º lugar do pódio do Pré-Mondioring de julho de 2023, de colete verde e vermelho, com o Shark ao meu lado"><div><b>2023</b><p>O Shark estreia no Pré e já sobe ao pódio.</p></div></li>
       <li class="marco marco--texto revela" style="--i:3"><div><b>2025</b><p>Campeão brasileiro na Cat 2 com o Shark, nas Olimpíadas CBKC.</p></div></li>
       <li class="marco revela" style="--i:4"><img src="img/v2/p-trofeu-cat3-2026-sem-base.webp" width="480" height="461" loading="lazy" decoding="async" alt="Os troféus da etapa em que o Shark e eu estreamos na Cat 3, em julho de 2026"><div><b>2026</b><p>De novo campeão brasileiro na Cat 2, agora no Brasil Open: bicampeão nacional, com vaga para o Mundial de 2026, na Romênia, que não pude aproveitar. Subi para a Cat 3, o nível máximo.</p></div></li>
-      <li class="marco marco--meta revela" style="--i:5"><div><b>Próximo passo</b><p>Seguir o calendário de provas, de olho num Mundial.</p></div></li>
+      <li class="marco marco--meta revela" style="--i:5"><div><b>Próximo passo</b><p>Seguir o calendário de provas nacionais, buscar um bom desempenho na Cat 3 e, se tudo der certo, chegar a um Mundial.</p></div></li>
     </ol>
   </div>
 </section>
@@ -854,15 +925,11 @@ p{margin:0 0 1em}
     <h2 class="titulo revela" id="t-aval" style="--i:1">Quem conhece<br><span class="vermelho">o meu trabalho.</span></h2>
     <p class="selo revela" style="--i:2"><span class="estrelas" role="img" aria-label="Nota 5,0 de 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg></span><b>5,0 no Google</b><span>K9 Pet's Club</span></p>
     <div class="aval">
-      <figure class="aval__card aval__card--destaque revela">
-        <img src="img/v2/avaliacao-milo.webp" width="640" height="392" loading="lazy" decoding="async" alt="O Milo, filhote de border collie preto e branco, deitado na grama">
-        <blockquote><p>"Ótimo estabelecimento, recomendo. Super atenciosos, cuidaram muito bem do meu Border Collie de 5 meses quando fui viajar, deixei com eles 12 dias. Russo ainda fez adestramento com ele todos os dias, fez socialização com outros cães que ele cuida, além dos passeios, estava melhor ainda o comportamento do Milo quando voltei de viagem."</p></blockquote>
-        <figcaption><b>Natan S.</b> no Google <span class="estrelas" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg></span></figcaption>
-      </figure>
-      <figure class="aval__card revela" style="--i:1"><blockquote><p>"Atendimento excelente! Respeito máximo ao animal e aos tutores. Indico muito"</p></blockquote><figcaption><b>Roberto C.</b> no Google</figcaption></figure>
-      <figure class="aval__card revela" style="--i:2"><blockquote><p>"Ótimo atendimento, você pode ter certeza que seu Pet vai ser bem cuidado. Recomendo."</p></blockquote><figcaption><b>Edson B.</b> no Google</figcaption></figure>
-      <figure class="aval__card revela" style="--i:3"><blockquote><p>"Ótimo pet shop e adestramento. Recomendo!!"</p></blockquote><figcaption><b>Eder O.</b> no Google</figcaption></figure>
-      <figure class="aval__card revela" style="--i:4"><blockquote><p>"…me surpreendi com o tratamento que ele recebeu, desde a recepção até a finalização do banho. A experiência e conhecimento que eles tem com cada raça, faz toda diferença."</p></blockquote><figcaption><b>Isabel B.</b> no Google</figcaption></figure>
+      <figure class="aval__card revela" style="--i:0"><figcaption><span class="aval__ini" aria-hidden="true">R</span><span class="aval__quem"><b>Roberto C.</b><span>Avaliação no Google</span></span></figcaption><span class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg></span><blockquote><p>"Atendimento excelente! Respeito máximo ao animal e aos tutores. Indico muito"</p></blockquote></figure>
+      <figure class="aval__card revela" style="--i:1"><figcaption><span class="aval__ini" aria-hidden="true">E</span><span class="aval__quem"><b>Edson B.</b><span>Avaliação no Google</span></span></figcaption><span class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg></span><blockquote><p>"Ótimo atendimento, você pode ter certeza que seu Pet vai ser bem cuidado. Recomendo."</p></blockquote></figure>
+      <figure class="aval__card revela" style="--i:2"><figcaption><span class="aval__ini" aria-hidden="true">N</span><span class="aval__quem"><b>Natan S.</b><span>Avaliação no Google</span></span></figcaption><span class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg></span><blockquote><p>"Ótimo estabelecimento, recomendo. Super atenciosos, cuidaram muito bem do meu Border Collie de 5 meses quando fui viajar, deixei com eles 12 dias. Russo ainda fez adestramento com ele todos os dias, fez socialização com outros cães que ele cuida, além dos passeios, estava melhor ainda o comportamento do Milo quando voltei de viagem."</p></blockquote></figure>
+      <figure class="aval__card revela" style="--i:3"><figcaption><span class="aval__ini" aria-hidden="true">E</span><span class="aval__quem"><b>Eder O.</b><span>Avaliação no Google</span></span></figcaption><span class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg></span><blockquote><p>"Ótimo pet shop e adestramento. Recomendo!!"</p></blockquote></figure>
+      <figure class="aval__card revela" style="--i:4"><figcaption><span class="aval__ini" aria-hidden="true">I</span><span class="aval__quem"><b>Isabel B.</b><span>Avaliação no Google</span></span></figcaption><span class="estrelas" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-estrela"/></svg></span><blockquote><p>"…me surpreendi com o tratamento que ele recebeu, desde a recepção até a finalização do banho. A experiência e conhecimento que eles tem com cada raça, faz toda diferença."</p></blockquote></figure>
     </div>
     <a class="btn btn--zap js-zap revela aval__btn" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero te contar o caso do meu cão."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-zap"/></svg>Me conta o caso do seu cão</a>
   </div>
@@ -877,7 +944,7 @@ p{margin:0 0 1em}
       <details class="revela"><summary>Quanto custa?<i aria-hidden="true"></i></summary>
         <p>Depende do caso. Primeiro eu entendo o seu cão. Depois te passo o caminho certo para ele e o valor, por escrito.</p></details>
       <details class="revela"><summary>Em quanto tempo o meu cão melhora?<i aria-hidden="true"></i></summary>
-        <p>Nos pacotes, eu defino com você os objetivos e o prazo para alcançar cada um, nos casos mais básicos e específicos, desde que a família siga o que eu passo. Em comportamentos mais complexos, como a reatividade, cada cão tem o seu ritmo, e eu te digo com sinceridade como ele está indo.</p></details>
+        <p>No programa de acompanhamento, eu defino com você os objetivos e o prazo para alcançar cada um, nos casos mais básicos e específicos, desde que a família siga o que eu passo. Em comportamentos mais complexos, como a reatividade, cada cão tem o seu ritmo, e eu te digo com sinceridade como ele está indo.</p></details>
       <details class="revela"><summary>Você usa força ou agressão?<i aria-hidden="true"></i></summary>
         <p>Não. Eu trabalho com método científico, baseado na análise do comportamento. Quando o cão precisa de limite, ele vem na menor dose possível e no momento certo, sempre sem agressão.</p></details>
       <details class="revela"><summary>Como começa um cão de assistência?<i aria-hidden="true"></i></summary>
@@ -885,9 +952,9 @@ p{margin:0 0 1em}
       <details class="revela"><summary>Cão de proteção é perigoso para a família?<i aria-hidden="true"></i></summary>
         <p>O cão bem treinado em proteção é um cão com mais controle, não menos. Antes de qualquer etapa de proteção vem a obediência, e o cão aprende a soltar e a parar no comando.</p></details>
       <details class="revela"><summary>Qual a diferença entre hospedagem e internato?<i aria-hidden="true"></i></summary>
-        <p>Na hospedagem, o cão fica hospedado e não treina, e ela é só para meus alunos. No internato, ele fica comigo 30 dias para treinar todo dia e volta com a entrega técnica para a família.</p></details>
+        <p>Na hospedagem, o cão fica hospedado e o foco não é o treino. Ela é só para meus alunos. No internato, ele fica comigo por um período combinado, em geral 30 dias, para treinar todo dia, e volta com a entrega técnica para a família.</p></details>
       <details class="revela"><summary>Você atende a distância?<i aria-hidden="true"></i></summary>
-        <p>Sim, pela mentoria. Eu oriento você a distância, em qualquer área em que trabalho. Quando dá, prefiro o pacote presencial, com acompanhamento mais de perto.</p></details>
+        <p>Sim, pela mentoria. Eu oriento você a distância, em qualquer área em que trabalho. Quando dá, prefiro o programa de acompanhamento, que é presencial e mais de perto.</p></details>
       <details class="revela"><summary>Atende cão adulto ou só filhote?<i aria-hidden="true"></i></summary>
         <p>Os dois. Atendo filhote, adulto e cão que já passou por outros treinos. Cada caso é um caso: a gente começa entendendo o seu.</p></details>
       <details class="revela"><summary>Onde você atende?<i aria-hidden="true"></i></summary>
@@ -910,7 +977,7 @@ p{margin:0 0 1em}
       </a>
       <a class="btn btn--insta revela" style="--i:4" href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-insta"/></svg>Seguir no Instagram</a>
     </div>
-    <ul class="insta__mosaico revela" style="--i:2" aria-label="Fotos do meu Instagram"><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-russo-shark-campo.webp" width="360" height="360" loading="lazy" decoding="async" alt="Eu abraçado ao Shark no campo, de colete verde e vermelho"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-shark-oculos.webp" width="360" height="360" loading="lazy" decoding="async" alt="O Shark de óculos escuros no balcão do K9 Pet's Club"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-maggy-colete.webp" width="360" height="360" loading="lazy" decoding="async" alt="A Maggy, de colete de assistência, olhando para a câmera"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-shark-salto.webp" width="360" height="360" loading="lazy" decoding="async" alt="O Shark saltando a paliçada, comigo ao lado"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-marley-olhando.webp" width="360" height="360" loading="lazy" decoding="async" alt="O Marley, golden, olhando para mim durante o treino na guia"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-maggy-mercado.webp" width="360" height="360" loading="lazy" decoding="async" alt="A Maggy deitada e tranquila no chão do mercado"></a></li></ul>
+    <ul class="insta__mosaico revela" style="--i:2" aria-label="Fotos do meu Instagram"><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-russo-shark-campo.webp" width="360" height="360" loading="lazy" decoding="async" alt="Eu abraçado ao Shark no campo, de colete verde e vermelho"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-russo-shark-olimpiadas-2025.webp" width="360" height="360" loading="lazy" decoding="async" alt="Eu no pódio das Olimpíadas CBKC 2025, com o certificado na mão e o Shark ao meu lado: campeões brasileiros na Cat 2"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-maggy-virada-inclusiva.webp" width="360" height="360" loading="lazy" decoding="async" alt="A Maggy, de colete da Virada Inclusiva, recebendo carinho do público no evento em Cotia"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-shark-salto.webp" width="360" height="360" loading="lazy" decoding="async" alt="O Shark saltando a paliçada, comigo ao lado"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-marley-olhando.webp" width="360" height="360" loading="lazy" decoding="async" alt="O Marley, golden, olhando para mim durante o treino na guia"></a></li><li><a href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><img src="img/ig/ig-maggy-mercado-corredor.webp" width="360" height="360" loading="lazy" decoding="async" alt="A Maggy, de colete e na guia, deitada e tranquila no corredor do mercado, ao lado do carrinho e do freezer"></a></li></ul>
   </div>
 </section>
 
@@ -941,7 +1008,7 @@ p{margin:0 0 1em}
     <span>Adestrador em São Paulo · cão de companhia, de assistência e de proteção</span>
     <span class="rodape__end">K9 Pet's Club · Rua Marco Aurélio, 211, Vila Romana, São Paulo/SP</span>
     <span class="rodape__links"><a class="rodape__ig" href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-insta"/></svg>@russo.k9pets</a> · <a class="js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o." target="_blank" rel="noopener" data-origem="rodape">WhatsApp</a></span>
-    <span>© 2026 Julio Russo · K9 Pet's Club</span>
+    <span>© 2026 Júlio Russo · K9 Pet's Club</span>
   </div>
 </footer>
 
