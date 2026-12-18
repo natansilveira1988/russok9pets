@@ -25,9 +25,18 @@
 <link rel="icon" href="img/k9-pets-club.webp" type="image/webp">
 <link rel="apple-touch-icon" href="img/k9-pets-club.webp">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="b223ecb0-3a9e-4bb6-b588-9ea1b21f38ee" data-domains="russok9pets.com.br"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlowcond-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton-400.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/barlow-400.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/barlow-500.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/barlowcond-500.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/barlowcond-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/barlowcond-700.woff2) format("woff2")}
+</style>
 <link rel="preload" as="image" href="img/capa-russo-caes.webp" fetchpriority="high">
 <style>
 /* =========================================================
@@ -70,7 +79,7 @@ p{margin:0 0 1em}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--margem)}
 .rotulo{font:600 13px/1.2 var(--f-apoio);letter-spacing:.18em;text-transform:uppercase}
 .rotulo .ponto{color:var(--destaque)}
-.titulo{font-family:var(--f-titulo);text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+.titulo{font-family:var(--f-titulo);text-transform:uppercase;line-height:1.06;letter-spacing:.005em}
 .vermelho{color:var(--destaque)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 :focus-visible{outline:3px solid var(--destaque);outline-offset:3px;border-radius:4px}
@@ -114,8 +123,9 @@ p{margin:0 0 1em}
 .capa > .wrap{width:100%}
 .capa__texto{position:relative;max-width:min(58%,720px)}
 .capa .rotulo{margin-bottom:22px;color:var(--bege)}
-.capa h1{font-size:clamp(60px,10.4vw,var(--titulo-max))}
-.capa h1 .linha{display:block;overflow:hidden;padding:.14em 0 .04em;margin-top:-.14em}
+.capa h1{font-size:clamp(56px,9.4vw,calc(var(--titulo-max)*.9))}
+.capa h1{line-height:.98}
+.capa h1 .linha{display:block;overflow:hidden;padding:.17em 0 .02em;margin-top:-.09em}
 .capa h1 .linha > span{display:inline-block}
 .risca{position:relative;display:inline-block}
 .risca::after{content:"";position:absolute;left:-2%;right:-2%;top:47%;height:.09em;background:var(--destaque);transform:scaleX(0);transform-origin:left;border-radius:2px}
@@ -159,7 +169,7 @@ p{margin:0 0 1em}
 .lista-dor li{display:flex;gap:18px;align-items:baseline;padding:20px 0;border-top:1px solid rgba(11,11,11,.16);font:600 clamp(22px,2.4vw,30px)/1.15 var(--f-apoio);text-transform:uppercase}
 .lista-dor li:last-child{border-bottom:1px solid rgba(11,11,11,.16)}
 .lista-dor b{font:400 15px var(--f-titulo);color:#B3141C;min-width:28px}
-.virada{margin-top:40px;font:400 clamp(30px,3.6vw,46px)/1 var(--f-titulo);text-transform:uppercase}
+.virada{margin-top:40px;font:400 clamp(30px,3.6vw,46px)/1.08 var(--f-titulo);text-transform:uppercase}
 
 /* serviços */
 .servicos{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:56px}
@@ -168,7 +178,7 @@ p{margin:0 0 1em}
 .card:nth-child(4),.card:nth-child(5){grid-column:span 3}
 .card:hover{transform:translateY(-6px);box-shadow:0 22px 40px -22px rgba(11,11,11,.45)}
 .card .num{font:400 15px var(--f-titulo);color:#7a5326;letter-spacing:.06em}
-.card h3{font:400 clamp(30px,2.8vw,40px)/1 var(--f-titulo);text-transform:uppercase;margin:14px 0 14px}
+.card h3{font:400 clamp(30px,2.8vw,40px)/1.1 var(--f-titulo);text-transform:uppercase;margin:14px 0 14px}
 .card p{font-size:17px;color:#2b2926;margin:0}
 .card .tag{align-self:flex-start;margin-top:auto;padding-top:22px;font:700 13px/1 var(--f-apoio);letter-spacing:.14em;text-transform:uppercase;color:var(--destaque)}
 .card--escuro{background:var(--preto);color:var(--creme)}
@@ -183,7 +193,7 @@ p{margin:0 0 1em}
 .passos .n{display:block;font:400 clamp(56px,6vw,88px)/1 var(--f-titulo);color:transparent;-webkit-text-stroke:1.5px var(--caramelo);margin:26px 0 14px}
 .passos h3{font:700 24px/1.1 var(--f-apoio);text-transform:uppercase;letter-spacing:.04em;margin-bottom:10px}
 .passos p{color:rgba(243,235,221,.76);font-size:17px}
-.assinatura{margin-top:72px;font:400 clamp(34px,5vw,64px)/1 var(--f-titulo);text-transform:uppercase}
+.assinatura{margin-top:72px;font:400 clamp(34px,5vw,64px)/1.08 var(--f-titulo);text-transform:uppercase}
 
 /* prova: do campo para casa */
 .prova{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;margin-top:56px;align-items:end}
@@ -197,9 +207,9 @@ p{margin:0 0 1em}
 .prova .f1 img{object-position:30% 30%}
 .prova .txt{grid-column:9 / span 4;align-self:center}
 .prova .txt p{font-size:18px}
-.prova .txt h3{font:400 clamp(32px,3vw,44px)/1 var(--f-titulo);text-transform:uppercase;margin-bottom:16px}
+.prova .txt h3{font:400 clamp(32px,3vw,44px)/1.1 var(--f-titulo);text-transform:uppercase;margin-bottom:16px}
 .faixa-shark{margin-top:88px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center;border-top:1px solid rgba(11,11,11,.16);padding-top:56px}
-.faixa-shark h3{font:400 clamp(40px,5vw,72px)/.95 var(--f-titulo);text-transform:uppercase}
+.faixa-shark h3{font:400 clamp(40px,5vw,72px)/1.08 var(--f-titulo);text-transform:uppercase}
 
 /* quem sou eu */
 .quem{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,96px);align-items:center}
@@ -250,7 +260,7 @@ p{margin:0 0 1em}
   transition:transform var(--dur-s) var(--ease),box-shadow var(--dur-s) var(--ease)}
 .frente:hover{transform:translateY(-6px);box-shadow:0 24px 44px -24px rgba(11,11,11,.5)}
 .frente .num{font:400 15px var(--f-titulo);color:#7a5326;letter-spacing:.06em}
-.frente h3{font:400 clamp(36px,3.4vw,52px)/.95 var(--f-titulo);text-transform:uppercase;margin:16px 0 16px}
+.frente h3{font:400 clamp(36px,3.4vw,52px)/1.1 var(--f-titulo);text-transform:uppercase;margin:16px 0 16px}
 .frente__lead{font-size:18px;color:#2b2926}
 .frente ul{list-style:none;margin:6px 0 30px;padding:0}
 .frente li{position:relative;padding:12px 0 12px 22px;border-top:1px solid rgba(11,11,11,.14);font:600 18px/1.25 var(--f-apoio);text-transform:uppercase;letter-spacing:.02em}
@@ -265,13 +275,13 @@ p{margin:0 0 1em}
 .frente--escura li{border-color:rgba(243,235,221,.16)}
 .extras{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
 .extra{border:1.5px solid rgba(11,11,11,.18);border-radius:24px;padding:26px 28px}
-.extra h3{font:400 28px/1 var(--f-titulo);text-transform:uppercase;margin-bottom:10px}
+.extra h3{font:400 28px/1.1 var(--f-titulo);text-transform:uppercase;margin-bottom:10px}
 .extra p{margin:0;font-size:17px;color:#2b2926}
 .casos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:64px}
 .caso{border-top:2px solid var(--destaque);padding-top:22px}
 .caso h3{font:700 22px/1.15 var(--f-apoio);text-transform:uppercase;letter-spacing:.03em;margin-bottom:10px}
 .caso p{font-size:17px;color:#2b2926;margin:0}
-.destaque-linha{font:400 clamp(26px,2.6vw,36px)/1 var(--f-titulo);text-transform:uppercase;color:var(--destaque);margin:26px 0 28px}
+.destaque-linha{font:400 clamp(26px,2.6vw,36px)/1.1 var(--f-titulo);text-transform:uppercase;color:var(--destaque);margin:26px 0 28px}
 .faixa-shark .titulo{font-size:clamp(48px,7vw,104px)}
 .faixa-shark{margin-top:0;border-top:0;padding-top:0}
 .zap-fixo:not(.mostra){visibility:hidden}
@@ -290,6 +300,7 @@ p{margin:0 0 1em}
 
 .podio{margin-top:34px;max-width:360px;aspect-ratio:2/3}
 .podio small{font-size:11px;letter-spacing:.08em;opacity:.8}
+.frente__mais{display:inline-block;margin-top:14px;font:600 15px/1.3 "Barlow Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--caramelo);text-decoration:none}.frente__mais:hover{text-decoration:underline}
 .final__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;opacity:.55;filter:grayscale(.25)}
 .final::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(11,11,11,.55),rgba(11,11,11,.85))}
 .final .wrap{position:relative;z-index:1}
@@ -358,7 +369,7 @@ p{margin:0 0 1em}
   .capa__assist figcaption{font-size:10px;padding:6px 8px}
   .capa__fundo{bottom:auto;top:90px;font-size:44vw}
   .capa__luz{width:120vw;height:120vw;right:-40%;top:0}
-  .capa h1{font-size:clamp(58px,19vw,92px)}
+  .capa h1{font-size:clamp(54px,17.5vw,88px);line-height:1.06}
   .capa__sub{font-size:24px}
   .capa__acoes .btn{width:100%;justify-content:center}
   .numeros li{padding:24px 0 22px 18px}
@@ -388,12 +399,12 @@ p{margin:0 0 1em}
 .base h3{font:700 20px/1.1 var(--f-apoio);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
 .base p{margin:0;font-size:16px;color:#2b2926}
 .frentes{margin-top:40px}
-.subtitulo{font:400 clamp(34px,4.4vw,60px)/.95 var(--f-titulo);text-transform:uppercase}
+.subtitulo{font:400 clamp(34px,4.4vw,60px)/1.08 var(--f-titulo);text-transform:uppercase}
 .formatos{margin-top:clamp(64px,8vw,104px)}
 .formatos__grade{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
 .formato{background:#fff;border-radius:24px;padding:28px 28px 24px;border:1.5px solid rgba(11,11,11,.1)}
 .formato__tag{display:inline-block;font:700 12px/1 var(--f-apoio);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--preto);padding:7px 11px;border-radius:99px}
-.formato h4{font:400 clamp(28px,2.6vw,36px)/1 var(--f-titulo);text-transform:uppercase;margin:16px 0 12px}
+.formato h4{font:400 clamp(28px,2.6vw,36px)/1.1 var(--f-titulo);text-transform:uppercase;margin:16px 0 12px}
 .formato p{font-size:17px;color:#2b2926}
 .formato p:last-child{margin-bottom:0}
 .formato--hotel{background:transparent;border-style:dashed;border-color:rgba(11,11,11,.3)}
@@ -715,6 +726,7 @@ p{margin:0 0 1em}
           <li>Objetivos e prazo combinados com você nos casos básicos e específicos</li>
         </ul>
         <a class="btn btn--linha js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20adestrar%20o%20meu%20c%C3%A3o.%20Ra%C3%A7a%2C%20idade%20e%20o%20que%20est%C3%A1%20acontecendo%3A" target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero adestrar o meu cão. Raça, idade e o que está acontecendo:">Falar sobre o meu cão</a>
+        <a class="frente__mais" href="/adestramento/">Saiba mais sobre adestramento →</a>
       </article>
       <article class="frente frente--dourada revela" style="--i:1" id="assistencia">
         <span class="num">02</span>
@@ -727,6 +739,7 @@ p{margin:0 0 1em}
           <li>Plano a partir do que o terapeuta indica</li>
         </ul>
         <a class="btn btn--linha js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20c%C3%A3o%20de%20assist%C3%AAncia.%20Para%20quem%20%C3%A9%20o%20c%C3%A3o%20e%20o%20que%20ele%20precisa%20fazer%3A" target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero conversar sobre cão de assistência. Para quem é o cão e o que ele precisa fazer:">Falar sobre assistência</a>
+        <a class="frente__mais" href="/cao-de-assistencia/">Saiba mais sobre cão de assistência →</a>
       </article>
       <article class="frente frente--escura revela" style="--i:2" id="protecao">
         <span class="num">03</span>
@@ -739,6 +752,7 @@ p{margin:0 0 1em}
           <li>Opção de internato para proteção</li>
         </ul>
         <a class="btn btn--linha js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20treino%20de%20prote%C3%A7%C3%A3o.%20Ra%C3%A7a%20e%20idade%20do%20meu%20c%C3%A3o%20e%20o%20que%20espero%20dele%3A" target="_blank" rel="noopener" data-msg="Oi, Russo! Vim pelo site e quero saber do treino de proteção. Raça e idade do meu cão e o que espero dele:">Falar sobre proteção</a>
+        <a class="frente__mais" href="/cao-de-protecao/">Saiba mais sobre cão de proteção →</a>
       </article>
     </div>
 
@@ -1028,9 +1042,9 @@ p{margin:0 0 1em}
 
 <!-- CHAMADA FINAL -->
 <section class="final escuro" aria-labelledby="t-final">
-  <video class="final__video" autoplay muted loop playsinline preload="none" poster="img/russo-marley-junto-loop-poster.webp" aria-hidden="true" tabindex="-1">
-    <source src="img/russo-marley-junto-loop.webm" type="video/webm">
-    <source src="img/russo-marley-junto-loop.mp4" type="video/mp4">
+  <video class="final__video" muted loop playsinline preload="none" poster="img/russo-marley-junto-loop-poster.webp" aria-hidden="true" tabindex="-1">
+    <source data-src="img/russo-marley-junto-loop.mp4" type="video/mp4">
+    <source data-src="img/russo-marley-junto-loop.webm" type="video/webm">
   </video>
   <button class="pausa" type="button" aria-label="Pausar o vídeo do fundo" aria-pressed="false"><span aria-hidden="true">❚❚</span></button>
   <div class="wrap">
@@ -1050,7 +1064,7 @@ p{margin:0 0 1em}
 <footer class="rodape">
   <div class="wrap">
     <a class="marca" href="#inicio"><img src="img/k9-pets-club.webp" alt="K9 Pet's Club" width="56" height="56" loading="lazy"><span>RUSSO</span></a>
-    <span>Adestrador em São Paulo · cão de companhia, de assistência e de proteção</span>
+    <span>Adestrador em São Paulo · <a href="/adestramento/">adestramento</a>, <a href="/cao-de-assistencia/">cão de assistência</a> e <a href="/cao-de-protecao/">cão de proteção</a></span>
     <span class="rodape__end">K9 Pet's Club · Rua Marco Aurélio, 211, Vila Romana, São Paulo/SP</span>
     <span class="rodape__links"><a class="rodape__ig" href="https://www.instagram.com/russo.k9pets/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-insta"/></svg>@russo.k9pets</a> · <a class="js-zap" href="https://wa.me/5511947142053?text=Oi%2C%20Russo%21%20Vim%20pelo%20site%20e%20quero%20te%20contar%20o%20caso%20do%20meu%20c%C3%A3o.%20Ra%C3%A7a%2C%20idade%20e%20o%20que%20est%C3%A1%20acontecendo%3A" target="_blank" rel="noopener" data-origem="rodape">WhatsApp</a></span>
     <span>© 2026 Júlio Russo · K9 Pet's Club</span>
@@ -1068,8 +1082,15 @@ p{margin:0 0 1em}
 (() => {
 
   const vid=document.querySelector('.final__video'), pb=document.querySelector('.pausa');
-  if(vid&&pb){pb.addEventListener('click',()=>{const p=!vid.paused; if(p){vid.pause()}else{vid.play()} pb.setAttribute('aria-pressed',p); pb.setAttribute('aria-label',p?'Tocar o vídeo do fundo':'Pausar o vídeo do fundo'); pb.firstElementChild.textContent=p?'▶':'❚❚';});}
+  if(vid&&pb){pb.addEventListener('click',()=>{const p=pb.getAttribute('aria-pressed')!=='true'; if(p){vid.pause()}else if(vid.currentSrc){const r=vid.play(); if(r) r.catch(()=>{})} pb.setAttribute('aria-pressed',p); pb.setAttribute('aria-label',p?'Tocar o vídeo do fundo':'Pausar o vídeo do fundo'); pb.firstElementChild.textContent=p?'▶':'❚❚';});}
   const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // vídeo do fim: só carrega quando a pessoa chega perto dele
+  if(vid && !calmo && 'IntersectionObserver' in window){
+    const ov=new IntersectionObserver(es=>{ if(!es.some(e=>e.isIntersecting)) return; ov.disconnect();
+      vid.querySelectorAll('source[data-src]').forEach(x=>{x.src=x.dataset.src;}); vid.load();
+      if(pb && pb.getAttribute('aria-pressed')==='true') return; const pr=vid.play(); if(pr) pr.catch(()=>{}); },{rootMargin:'300px 0px'});
+    ov.observe(vid);
+  }
 
   /* ---- capa: a entrada começa quando a página carrega ---- */
   const capa = document.getElementById('capa');
