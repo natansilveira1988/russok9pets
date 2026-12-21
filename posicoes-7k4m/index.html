@@ -108,6 +108,10 @@ details ul{padding:8px 0 0 20px;display:grid;gap:7px}
 .run .pe{display:grid;gap:8px}.run .pe .ant{background:none;border:1px solid currentColor;border-radius:8px;min-height:46px}
 .run .centro .peq{max-height:34%}
 @media(orientation:landscape) and (max-height:520px){.run .centro.tc{position:relative;flex-direction:column;gap:6px;padding:4px 16px 4px calc(55% + 32px)}.run .tc .cena{position:absolute;left:16px;top:4px;width:55%}.run .tc img.peq{height:96px;max-height:none;margin:0 auto}.run .tc .grande{font-size:30px!important}.run .tc .medio{font-size:19px;margin-top:8px}.run .tc .num{font-size:60px}.run .pe{grid-auto-flow:column;grid-auto-columns:1fr}.run .pe .ant{order:-1}}
+.marc{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.marc button{background:none;border:1px solid currentColor;border-radius:8px;min-height:52px;padding:6px;font:700 17px/1.15 var(--sub)}
+.cena .pts text{font:400 40px var(--tit);fill:#fff}
+.sorteada{font:700 clamp(20px,4vmin,34px)/1.25 var(--sub);background:var(--creme);color:var(--preto);border-radius:8px;padding:8px 16px}
 /* nota */
 .lin{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--linha)}
 .lin>span,.lin>label{min-width:0}
@@ -175,32 +179,40 @@ details ul{padding:8px 0 0 20px;display:grid;gap:7px}
   <fieldset id="maisbox"><legend>Quantas posições</legend><div class="op" data-op="mais"></div></fieldset>
   <fieldset id="telabox"><legend>Na tela, durante as trocas</legend><div class="op" data-op="tela"></div></fieldset>
   <fieldset id="quembox"><legend>Como a posição muda</legend><div class="op" data-op="quem"></div></fieldset>
+  <p id="queminfo" class="leve"></p>
+  <fieldset id="vozbox"><legend>Como você recebe a posição</legend><div class="op" data-op="voz"></div></fieldset>
+  <p id="vozinfo" class="leve"></p>
+  <button class="seg" id="tvoz">Testar a voz</button>
   <div id="livrebox"></div>
   <button class="go" id="pgo"></button>
+  <button class="seg" id="perros">Ver os erros que tiram ponto</button>
   <h2>Como é na prova</h2>
   <ol class="passos">
     <li><b>Preparação.</b> Espere com o cão na linha de preparação, a 3 m da partida. Na prova, não entram comida nem brinquedo no campo.</li>
     <li><b>1º toque da buzina.</b> Vá para a partida e coloque o cão sentado. Você tem 30 segundos.</li>
-    <li><b>Sinal do juiz.</b> Mande a posição inicial que a tela mostrar. Se quiser, dê um comando de "fica". Afaste-se <span class="dd"></span>, sempre vendo o cão.</li>
+    <li><b>Sinal do juiz.</b> Mande a posição inicial. É o juiz que indica, e ela pode ser sorteada antes. Se quiser, dê um comando de "fica". Afaste-se <span class="dd"></span>, sempre vendo o cão.</li>
     <li><b>As trocas.</b> A figura muda e só então você dá o comando. O cão mantém a posição até a próxima. São até 2 comandos adicionais em cada uma.</li>
-    <li><b>Chamada.</b> Um comando para o cão vir ao junto. Espere a buzina final antes de sair do lugar.</li>
+    <li><b>Chamada.</b> Um comando só para o cão vir ao junto, sentado ao seu lado. Espere a buzina final antes de sair do lugar.</li>
   </ol>
   <details><summary>Onde colocar a tela</summary><ul>
     <li>Atrás do cão, virada para você, como no desenho. O cão não deve ver a figura mudar.</li>
-    <li>Se o celular ficar pequeno de longe, peça a um ajudante para segurar ou use o tablet.</li>
-    <li>O aplicativo não fala a posição em voz alta. O regulamento sugere figuras justamente para o cão não obedecer ao comissário.</li></ul></details>
+    <li>De longe o celular fica pequeno. Use o tablet, peça a um ajudante para segurar a tela ou ligue a voz no fone.</li>
+    <li>A voz é só para o fone. Se o cão ouvir a posição, ele pode obedecer ao aplicativo e não a você.</li></ul></details>
   <details><summary>O que tira ponto</summary><ul>
-    <li>Não fez a posição: perde os 3 pontos dela. Se não fizer depois dos 2 comandos adicionais, o exercício acaba.</li>
+    <li>Não fez, nem com os 2 comandos adicionais: perde a posição, as que faltavam e a chamada.</li>
     <li>Antecipou, mudando antes do comando: perde a posição.</li>
-    <li>Mudou a posição inicial: −2. Andou: −1 por metro.</li>
+    <li>Saiu antes da hora, sem a placa mudar: perde a posição que ele deixou. Mande de novo.</li>
+    <li>Nome e comando ditos com uma pausa no meio contam como dois comandos.</li>
+    <li>Mudou a posição inicial: −2. Você precisa mandar de novo, com até 2 comandos adicionais. Se ele não fizer, o exercício acaba.</li>
+    <li>Andou para a frente: −1 por metro.</li>
     <li>Voltou para você antes do fim: perde a chamada e as posições que faltavam.</li>
     <li>Avançou meio metro: −0,5 na atitude geral.</li></ul></details>
-  <p class="leve">O regulamento não define o tempo entre as posições. O ritmo da prova real foi medido em um percurso de Cat 3 do Mundial FCI de 2026; o juiz da sua prova pode ir mais rápido ou mais devagar. O simulador nunca pede a mesma posição duas vezes seguidas.</p>
+  <p class="leve">O regulamento não define o tempo entre as posições. O ritmo daqui é uma aproximação, medida em 6 vídeos de prova, só 1 deles de Cat 1, com erro de até 1 segundo. O juiz da sua prova pode ir mais rápido ou mais devagar. O simulador nunca pede a mesma posição duas vezes seguidas.</p>
 </main>
 
 <main class="tela" id="pnota" hidden>
   <h2>Sua súmula</h2>
-  <p class="leve">Tudo começa marcado como certo. Mude só o que aconteceu.</p>
+  <p class="leve" id="pintro"></p>
   <div id="plist"></div>
   <div class="sum" id="psum" aria-live="polite"></div>
   <div id="pperdas"></div>
@@ -252,7 +264,7 @@ details ul{padding:8px 0 0 20px;display:grid;gap:7px}
 <section class="run" id="run" hidden>
   <div class="barra"><span id="rinfo"></span><button id="rsair">Sair</button></div>
   <div class="centro" id="rcentro" aria-live="assertive"></div>
-  <div class="pe"><button class="go" id="rbtn"></button><button class="ant" id="rant" hidden>Anterior</button></div>
+  <div class="pe"><button class="go" id="rbtn"></button><div class="marc" id="rmarc" hidden><button data-m="repetiu">Repetiu o comando</button><button data-m="antecipou">Antecipou</button><button data-m="parou">Não fez</button></div><button class="ant" id="rant" hidden>Anterior</button></div>
 </section>
 
 <script>
@@ -288,7 +300,7 @@ const ACABA=["parou","voltou"],VALE=["ok","repetiu"];
 function sumula(cat,{res,metros=0,mudouInicial=false,chamada=true,extras=0,fim=false,anulado=false,ag=0,agBuzina=false}){
   const max=CAT[cat].max,perdas=[];let p=max;
   const tira=(txt,n)=>{if(n>0){perdas.push({txt,n});p-=n;}};
-  if(anulado){tira("Exercício anulado",max);return{pontos:0,ag:0,saldo:0,pct:0,perdas};}
+  if(anulado){tira(typeof anulado==="string"?anulado:"Exercício anulado",max);return{pontos:0,ag:0,saldo:0,pct:0,perdas};}
   let i=0;for(;i<res.length;i++){if(!VALE.includes(res[i]))tira(i,3);if(ACABA.includes(res[i]))break;}
   const acabou=i<res.length;
   if(acabou)tira("Posições que faltavam",3*(res.length-i-1));
@@ -338,11 +350,20 @@ function ruido(d,freq,vol){
 }
 const tiro=()=>ruido(.5,2600,.9), toque=()=>ruido(.16,260,1);
 
+/* voz só para o fone do condutor */
+const TEMVOZ="speechSynthesis" in window&&"SpeechSynthesisUtterance" in window;
+function falar(txt,teste){
+  if(!TEMVOZ||!teste&&(cfg.voz!=="sim"||cfg.sim==="aula"))return;
+  try{const s=speechSynthesis,u=new SpeechSynthesisUtterance(txt),v=s.getVoices().find(x=>/^pt[-_]br/i.test(x.lang));
+    if(s.speaking||s.pending)s.cancel();u.lang="pt-BR";if(v)u.voice=v;s.speak(u);}catch(e){}
+}
+
 /* ---------- opções ---------- */
 const OPS={
   cat:[["1"],["2"],["3"]],
   dist:[["prova","A da prova"],["meia","Metade"],["perto","2 m"]],
-  quem:[["auto","Sozinha, no tempo"],["ajuda","Quando tocar na tela"]],
+  quem:[["ajuda","Ajudante toca na tela"],["auto","Sozinha, no tempo"]],
+  voz:[["nao","Só a figura"],["sim","Figura e voz no fone"]],
   sim:[["aula","Aprender"],["real","Prova real"],["livre","Treino livre"]],
   tela:[["fig","Só a figura"],["cena","Figura e explicação"]],
   mais:[["0","Normal"],["1","+1"],["2","+2"],["3","+3"]],
@@ -353,7 +374,7 @@ const OPS={
   tiros:[["nao","Desligado"],["sim","Ligado"]],
   vel:[["0.6","Lenta"],["1","Normal"],["1.3","Rápida"]]
 };
-let cfg={cat:"1",dist:"prova",sim:"aula",tela:"fig",mais:"0",quem:"auto",vari:"sim",seg:5,longe:15,modo:"prova",prop:"0.5",atraso:"x",tiros:"nao",vel:"0.6"};
+let cfg={cat:"1",dist:"prova",sim:"aula",tela:"fig",mais:"0",quem:"ajuda",voz:"nao",vari:"sim",seg:5,longe:15,modo:"prova",prop:"0.5",atraso:"x",tiros:"nao",vel:"0.6"};
 try{const s=JSON.parse(localStorage.getItem("sim-mondio")||"{}");for(const k in s)if(OPS[k]&&OPS[k].some(o=>o[0]===s[k]))cfg[k]=s[k];for(const k of["seg","longe"])if(s[k]>=2&&s[k]<=60)cfg[k]=+s[k];}catch(e){}
 const salvar=()=>{try{localStorage.setItem("sim-mondio",JSON.stringify(cfg));}catch(_){}};
 document.querySelectorAll("[data-op]").forEach(box=>{
@@ -361,9 +382,9 @@ document.querySelectorAll("[data-op]").forEach(box=>{
   box.innerHTML=OPS[k].map(([v,t])=>`<label><input type="radio" id="${k}-${v.replace(".","_")}" name="${k}" value="${v}" ${cfg[k]===v?"checked":""}><span>${t}</span></label>`).join("");
   box.addEventListener("change",e=>{cfg[k]=e.target.value;try{localStorage.setItem("sim-mondio",JSON.stringify(cfg));}catch(_){}ajustar();});
 });
-/* tempos em segundos. Cat 3: medido; Cat 1 e 2: estimado pela distância menor */
-const REAL={1:9,2:12,3:16};
-const tempos=()=>cfg.sim!=="livre"?{afasta:REAL[cfg.cat],min:4,max:5}:{afasta:cfg.longe,min:cfg.vari==="sim"?Math.max(1.5,cfg.seg*.7):cfg.seg,max:cfg.vari==="sim"?cfg.seg*1.3:cfg.seg};
+/* tempos em segundos, medidos em vídeos de prova (coletas/mondioring-tempos-posicoes-2026-12-21/MEDIDAS.md) */
+const REAL={1:9,2:17,3:16},RITMO={1:[4,6],2:[3,5],3:[3,5]};
+const tempos=()=>cfg.sim!=="livre"?{afasta:REAL[cfg.cat],min:RITMO[cfg.cat][0],max:RITMO[cfg.cat][1]}:{afasta:cfg.longe,min:cfg.vari==="sim"?Math.max(1.5,cfg.seg*.7):cfg.seg,max:cfg.vari==="sim"?cfg.seg*1.3:cfg.seg};
 const metros=()=>cfg.sim!=="livre"?CAT[cfg.cat].d:cfg.dist==="perto"?2:cfg.dist==="meia"?CAT[cfg.cat].d/2:CAT[cfg.cat].d;
 const campo=d=>`<div class="linha"><span class="tl">TELA</span><img src="${IMG.senta}" alt=""><i>${fmt(d)} m</i><img class="c" src="${COND}" alt=""></div><div class="leg"><span>Tela atrás do cão</span><span>Condutor</span></div>`;
 function ajustar(){
@@ -376,14 +397,17 @@ function ajustar(){
   for(const k in nomes)$("dist-"+k).nextElementSibling.textContent=nomes[k];
   $("distinfo").textContent=m===c.d?"É a distância do regulamento.":`Treino adaptado. Na prova da Cat ${cfg.cat} são ${c.d} m.`;
   const naula=cfg.sim==="aula";
-  $("siminfo").textContent={aula:"Uma animação mostra cada etapa da prova. Não precisa do cão.",real:"Igual à prova: distância, número de posições e tempos fixos.",livre:"Você escolhe a distância, os tempos e quantas posições."}[cfg.sim];
+  $("siminfo").textContent={aula:"Uma animação mostra cada etapa da prova. Não precisa do cão.",real:"Distância e número de posições da prova, com ritmo parecido.",livre:"Você escolhe a distância, os tempos e quantas posições."}[cfg.sim];
   $("maisbox").hidden=cfg.sim!=="livre";$("telabox").hidden=$("quembox").hidden=naula;
   for(const [v] of OPS.mais)$("mais-"+v).nextElementSibling.textContent=v==="0"?`${c.n} (prova)`:String(c.n+ +v);
   const real=cfg.sim==="real",auto=cfg.quem==="auto",ln=(a,b)=>`<div class="lin"><span>${a}</span><b>${b}</b></div>`;
   $("distbox").hidden=$("distinfo").hidden=cfg.sim!=="livre";$("realbox").hidden=!real;$("livrebox").hidden=cfg.sim!=="livre"||!auto;
   $("pgo").textContent=naula?"Ver como funciona":real?"Começar a prova":"Começar o treino";
   $("realbox").innerHTML=ln("Posicionar o cão, a partir do 1º toque","até 30 s")+ln("Distância do cão",c.d+" m")
-   +(auto?ln(cfg.cat==="3"?"Do afastamento à 1ª posição":"Do afastamento à 1ª posição, estimado",REAL[cfg.cat]+" s")+ln("Entre as posições","4 a 5 s"):ln("Entre as posições","no seu toque"));
+   +(auto?ln("Para se afastar do cão",REAL[cfg.cat]+" s")+ln("Entre as posições",RITMO[cfg.cat].join(" a ")+" s"):ln("Entre as posições","no toque do ajudante"));
+  $("queminfo").hidden=naula;$("queminfo").textContent=auto?"A tela segue o tempo e não espera o cão. Serve para um cão que já faz bem o exercício.":"Recomendado: é o mais parecido com a prova. O ajudante mostra a próxima posição e já marca se o cão fez, antecipou ou não fez.";
+  $("vozbox").hidden=$("vozinfo").hidden=naula||!TEMVOZ;$("tvoz").hidden=naula||!TEMVOZ||cfg.voz!=="sim";
+  $("vozinfo").textContent=cfg.voz==="sim"?"Ligue o fone antes de começar. Sem o fone, o cão ouve a posição. A buzina também sai no fone.":"Em muitas provas o auxiliar do juiz fica ao seu lado e passa a posição. A voz no fone faz esse papel.";
   $("propbox").hidden=cfg.modo!=="avulso";
 }
 const VARI=`<fieldset style="padding-top:12px"><legend>Ritmo</legend><div class="op" id="varibox">${OPS.vari.map(([v,x])=>`<label><input type="radio" id="vari-${v}" name="vari" value="${v}" ${cfg.vari===v?"checked":""}><span>${x}</span></label>`).join("")}</div></fieldset>`;
@@ -408,13 +432,16 @@ function mostrar(id){
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-ir]");if(b)mostrar(b.dataset.ir);});
 $("teste").onclick=()=>buzina();
+$("tvoz").onclick=()=>{audio();falar("Senta. Deita. Em pé.",true);};
 let sairPara="home";
-$("rsair").onclick=()=>mostrar(sairPara);
+$("rsair").onclick=()=>{if(TEMVOZ)speechSynthesis.cancel();mostrar(sairPara);};
+let marcar=null;
+$("rmarc").onclick=e=>{const b=e.target.closest("[data-m]"),f=marcar;if(b&&f){marcar=null;audio();f(b.dataset.m);}};
 let passo=null;
 $("rbtn").onclick=()=>{audio();const f=passo;passo=null;if(f)f();};
 function quadro({cor="",info="",html="",btn="",prox=null}){
   $("run").className="run "+cor;$("rinfo").textContent=info;$("rcentro").innerHTML=html;$("rcentro").classList.toggle("tc",html.includes('class="cena'));
-  $("rant").hidden=true;$("rbtn").hidden=!btn;$("rbtn").textContent=btn;passo=prox;
+  $("rant").hidden=$("rmarc").hidden=true;marcar=null;$("rbtn").hidden=!btn;$("rbtn").textContent=btn;passo=prox;
 }
 function contagem(seg,fim,id="cont"){
   const ate=performance.now()+seg*1000;
@@ -458,15 +485,15 @@ function animaTroca(p){
 
 /* ---------- aprender: a prova contada passo a passo ---------- */
 const AULA=[
-  ()=>["Quem fica onde",CENAS.lugares(),"O cão fica de costas para os juízes e olha só para você. Atrás dele, uma placa mostra a posição. No treino, esta tela faz o papel da placa e da buzina."],
-  ()=>["1. Espere na preparação",CENAS.espera(),"Fique com o cão na linha de preparação, a 3 metros da partida. Aguarde a buzina."],
+  ()=>["Quem fica onde",CENAS.lugares(),"O cão fica de costas para os juízes e olha só para você. Atrás dele, uma placa mostra a posição. Em algumas provas não há placa: o auxiliar do juiz fica ao seu lado e passa a posição."],
+  ()=>["1. Espere na preparação",CENAS.espera(),"Fique com o cão na linha de preparação, a 3 metros da partida. O juiz indica a posição inicial, que pode ser sorteada antes. Aguarde a buzina."],
   ()=>["2. Tocou a buzina",CENAS.vai(),"Vá com o cão até a partida e mande sentar. Você tem 30 segundos.",buzina],
-  ()=>["3. Posição inicial",CENAS.inicial(P.inicial),`A placa mostra uma posição, que é sorteada. Dê o comando: ${NOME[P.inicial].toLowerCase()}. Se quiser, diga também "fica".`,buzina],
+  ()=>["3. Posição inicial",CENAS.inicial(P.inicial),`O juiz dá o sinal. Mande a posição inicial: ${NOME[P.inicial].toLowerCase()}. Se quiser, diga também "fica".`,buzina],
   ()=>["4. Afaste-se",CENAS.afasta(P.inicial),`Vá até ${fmt(P.m)} metros, sempre vendo o cão. Ele não pode sair do lugar nem mudar de posição.`],
   ()=>["5. As trocas",CENAS.troca(P.ordem[0],P.inicial),`<span id="aulan"></span>A placa muda, você dá o comando e o cão troca. São ${P.ordem.length} posições, neste ritmo.`,()=>aulaTrocas(0)],
-  ()=>["6. Chame o cão",CENAS.chama(),"Depois da última posição, dê um comando só para ele vir ao junto."],
+  ()=>["6. Chame o cão",CENAS.chama(),"Depois da última posição, dê um comando só para ele vir ao junto, que é sentado ao seu lado."],
   ()=>["7. Buzina final",CENAS.fim(),"Fique parado com o cão no junto até a buzina tocar. Aí acabou.",buzina],
-  ()=>["Agora é a sua vez",`<div class="campo">${campo(P.m)}</div>`,"Deixe a tela atrás do cão, virada para você. Se ficar pequena de longe, peça a um ajudante para segurar."]
+  ()=>["Agora é a sua vez",`<div class="campo">${campo(P.m)}</div>`,`Esta tela faz o papel da placa e da buzina. Deixe atrás do cão, virada para você, de preferência com um ajudante.</p><p><button class="seg" id="aerros">Ver os erros que tiram ponto</button>`,()=>{$("aerros").onclick=()=>erros(0);}]
 ];
 function aulaTrocas(i){
   const e=$("aulan"),n=P.ordem.length;if(!e)return;
@@ -482,6 +509,50 @@ function aula(i){
   if(faz)faz();
 }
 
+/* ---------- erros em animação ---------- */
+const M1=54; /* 1 metro no desenho */
+const selo=(txt,cor)=>`<g class="pts"><rect x="${X.part-txt.length*11-18}" y="104" width="${txt.length*22+36}" height="54" rx="8" fill="${cor}"/><text x="${X.part}" y="146">${txt}</text></g>`;
+const ERROS=[
+  {t:"Antecipou",txt:"A placa mudou e o cão trocou antes do seu comando. Perde os 3 pontos da posição.",ini:["senta","senta"],
+    passos:[[1.2,"placa","deita"],[1.9,"cao","deita"],[2.1,"pts","−3"]]},
+  {t:"Saiu antes da hora",txt:"A placa não mudou, mas o cão trocou sozinho. Perde os 3 pontos da posição que ele deixou. Mande de novo.",ini:["deita","deita"],
+    passos:[[1.6,"cao","senta"],[1.8,"pts","−3"],[3.2,"fala","Deita!"],[3.8,"cao","deita"]]},
+  {t:"Andou para a frente",txt:"O cão fez a posição, mas andou. Perde 1 ponto por metro. Meio metro tira 0,5 na atitude geral.",ini:["empe","empe"],
+    passos:[[1,"placa","deita"],[1.7,"fala","Deita!"],[2,"cao","empe",M1/2],[2.3,"cao","deita",M1],[2.5,"regua"],[2.7,"pts","−1"]]},
+  {t:"Voltou para você",txt:"O exercício acaba. Perde a chamada e todas as posições que faltavam. As que ele já fez continuam valendo.",ini:["deita","deita"],
+    passos:[[1.2,"corre"],[3.6,"pts","acabou"]]},
+  {t:"Mudou a posição inicial",txt:"Você se afastou e o cão mudou antes da primeira troca. Perde 2 pontos e você precisa mandar de novo. Se ele não fizer nem com 2 comandos adicionais, o exercício acaba.",ini:["deita","deita"],anda:true,
+    passos:[[2,"cao","empe"],[2.3,"pts","−2"],[4,"fala","Deita!"],[4.6,"cao","deita"]]},
+  {t:"Precisou repetir",txt:"Você pode repetir o comando até 2 vezes, e a posição ainda vale. Se mesmo assim ele não fizer, o exercício acaba.",ini:["senta","senta"],
+    passos:[[1,"placa","deita"],[1.7,"fala","Deita!"],[2.7,"fala",""],[3.2,"fala","Deita!"],[3.8,"cao","deita"],[4,"pts","vale","#0f8743"]]}
+];
+function cenaErro(e){
+  const h=e.anda?`<g class="move" style="--t:7s;--de:${X.part+70-X.cond}px">${homemAnda(X.cond)}</g><g class="para" style="--t:7s">${homem(X.cond)}</g>`:homem(X.cond);
+  return cena(LUG()+marca(X.part,"Cão")+marca(X.cond,"Você")+juiz(false)+`<g data-e="placa">${placa(e.ini[0])}</g><g data-e="cao">${cao(e.ini[1],X.part)}</g>${h}<g data-e="fala"></g><g data-e="pts"></g>`,e.t+". "+e.txt);
+}
+function animaErro(e){
+  const g=k=>document.querySelector(`[data-e="${k}"]`);if(!g("cao"))return;
+  document.querySelector("#rcentro .cena").outerHTML=cenaErro(e);
+  for(const [s,que,a,b] of e.passos)depois(s,()=>{
+    if(!g("cao"))return;
+    if(que==="placa")g("placa").innerHTML=placa(a);
+    if(que==="cao")g("cao").innerHTML=cao(a,X.part+(b||0));
+    if(que==="fala")g("fala").innerHTML=a?fala(a):"";
+    if(que==="pts")g("pts").innerHTML=selo(a,b||"#e3202a");
+    if(que==="regua")g("fala").innerHTML+=`<path d="M${X.part} ${CH+12}H${X.part+M1}" stroke="#e3202a" stroke-width="7"/><text x="${X.part+M1+34}" y="${CH+38}">1 m</text>`;
+    if(que==="corre")g("cao").innerHTML=`<g class="uma"><g class="move" style="--t:4s;--de:-230px">${caoTrota(X.cond-15)}</g><g class="para" style="--t:4s">${cao("senta",X.cond-50)}</g></g>`;
+  });
+  depois(7,()=>animaErro(e));
+}
+function erros(i){
+  limpar();mostrar("run");sairPara="pset";
+  const e=ERROS[i],fim=i===ERROS.length-1;
+  quadro({info:`Erros · ${i+1} de ${ERROS.length}`,html:`${cenaErro(e)}<p class="grande" style="font-size:clamp(34px,8vmin,80px)">${e.t}</p><p class="medio">${e.txt}</p>`,btn:fim?"Entendi":"Próximo",prox:()=>fim?mostrar("pset"):erros(i+1)});
+  $("rant").hidden=!i;$("rant").onclick=()=>erros(i-1);
+  animaErro(e);
+}
+$("perros").onclick=()=>erros(0);
+
 /* ---------- posições no campo ---------- */
 let P;
 $("pgo").onclick=$("pde").onclick=()=>comecar();
@@ -491,20 +562,23 @@ function comecar(){
   if(cfg.sim==="livre")P.ordem=somarExtras(P.ordem,+cfg.mais);
   mostrar("run");
   if(cfg.sim==="aula")return aula(0);
+  P.marc=P.ordem.map(()=>"ok");falar("Vá para a preparação. Posição inicial: "+NOME[P.inicial]+".");
+  const sorteada=`<p class="sorteada">Posição inicial sorteada: ${NOME[P.inicial]}</p>`;
   if(cfg.quem==="auto"){
-    quadro({info:"Troca de posições",html:`<div class="campo">${campo(P.m)}</div><p class="medio">Deixe a tela atrás de onde o cão vai ficar e vá com ele para a linha de preparação, a 3 m da partida.</p><p class="num" id="cont"></p>`,btn:"Já estou na preparação",prox:espera});
+    quadro({info:"Troca de posições",html:`<div class="campo">${campo(P.m)}</div>${sorteada}<p class="medio">Deixe a tela atrás de onde o cão vai ficar e vá com ele para a linha de preparação, a 3 m da partida.</p><p class="num" id="cont"></p>`,btn:"Já estou na preparação",prox:espera});
     contagem(15,espera);
-  }else quadro({info:"Troca de posições",html:`<div class="campo">${campo(P.m)}</div><p class="medio">Tela atrás do cão. Condutor e cão esperam na linha de preparação, a 3 m da partida.</p>`,btn:"Já estou na preparação",prox:espera});
+  }else quadro({info:"Troca de posições",html:`<div class="campo">${campo(P.m)}</div>${sorteada}<p class="medio">O ajudante segura a tela atrás do cão. Condutor e cão esperam na linha de preparação, a 3 m da partida.</p>`,btn:"Já estou na preparação",prox:espera});
 }
 function espera(){
   limpar();const auto=cfg.quem==="auto";
-  quadro({info:"Preparação",html:`${CENAS.espera()}<p class="grande">Aguarde a buzina</p><p class="medio">Fique com o cão na linha de preparação.</p>`,btn:auto?"":"1º toque da buzina",prox:auto?null:partida});
+  quadro({info:"Preparação",html:`${CENAS.espera()}<p class="grande">Aguarde a buzina</p><p class="medio">Fique com o cão na linha de preparação. Posição inicial: ${NOME[P.inicial].toLowerCase()}.</p>`,btn:auto?"":"1º toque da buzina",prox:auto?null:partida});
   if(auto)depois(3+Math.random()*3,partida);
 }
 function partida(){
   limpar();buzina();
   const auto=cfg.quem==="auto";
-  quadro({info:"Posicionamento",html:`${CENAS.vai()}<p class="medio" id="pmsg">Vá com o cão até a posição marcada e mande sentar.</p><p class="num" id="cont"></p>`,btn:"Cão pronto: sinal do juiz",prox:inicial});
+  quadro({info:"Posicionamento",html:`${CENAS.vai()}<p class="medio" id="pmsg">Vá com o cão até a posição marcada e mande sentar.${auto&&P.real?" A tela segue sozinha em 30 segundos. Na prova, passar disso anula o exercício.":""}</p><p class="num" id="cont"></p>`,btn:"Cão pronto: sinal do juiz",prox:inicial});
+  depois(.8,()=>falar("Vá para a partida."));
   contagem(30,()=>{if(auto)inicial();else if(P.real){buzina();quadro({cor:"verm",info:"Fim",html:`<p class="grande">Exercício anulado</p><p class="medio">Passou de 30 segundos para posicionar o cão.</p>`,btn:"Tentar de novo",prox:()=>mostrar("pset")});}else $("pmsg").textContent="Passou de 30 segundos. Na prova, o exercício seria anulado.";});
 }
 function figura(p,info,extra="",btn="",prox=null){
@@ -514,11 +588,13 @@ function inicial(){
   limpar();buzina();
   const auto=cfg.quem==="auto";
   figura(P.inicial,"Posição inicial",`<p class="medio">Pode dar o comando.</p>`,auto&&P.real?"":"Cão na posição",auto&&P.real?null:afastar);
+  depois(.8,()=>falar(NOME[P.inicial]));
   if(auto)depois(3,afastar);
 }
 function afastar(){
   limpar();const auto=cfg.quem==="auto";
   quadro({cor:"claro",info:"Posição inicial",html:`${CENAS.afasta(P.inicial)}<p class="grande">Afaste-se ${fmt(P.m)} m</p><p class="medio">Sempre de olho no cão. Ele fica em: ${NOME[P.inicial].toLowerCase()}.</p>${auto?`<p class="num" id="cont"></p>`:""}`,btn:auto?(P.real?"":"Já estou no lugar"):"Condutor no lugar",prox:auto&&P.real?null:()=>posicao(0)});
+  falar("Afaste-se.");
   if(auto)contagem(P.t.afasta,()=>posicao(0));
 }
 function posicao(i){
@@ -526,11 +602,14 @@ function posicao(i){
   const auto=cfg.quem==="auto",n=P.ordem.length;
   if(i>=n){
     quadro({cor:"claro",info:"Chamada",html:`${CENAS.chama()}<p class="grande">Chame o cão</p><p class="medio">Um comando só, para o junto. Espere a buzina.</p>`,btn:"Cão no junto: fim",prox:fimPos});
+    falar("Chame o cão.");
     if(auto)depois(8,fimPos);
     return;
   }
   const comCena=cfg.tela==="cena",p=P.ordem[i];
-  figura(p,`Posição ${i+1} de ${n}${i>=CAT[P.cat].n?" · extra":""}`,comCena?CENAS.troca(p,i?P.ordem[i-1]:P.inicial):`<p class="medio">Pode dar o comando.</p>`,auto&&P.real?"":(i+1<n?"Próxima posição":"Ir para a chamada"),auto&&P.real?null:()=>posicao(i+1));
+  figura(p,`Posição ${i+1} de ${n}${i>=CAT[P.cat].n?" · extra":""}`,comCena?CENAS.troca(p,i?P.ordem[i-1]:P.inicial):`<p class="medio">Pode dar o comando.</p>`,auto?(P.real?"":i+1<n?"Próxima posição":"Ir para a chamada"):i+1<n?"Fez: próxima posição":"Fez: ir para a chamada",auto&&P.real?null:()=>posicao(i+1));
+  falar(NOME[p]);
+  if(!auto){$("rmarc").hidden=false;marcar=m=>{P.marc[i]=m;m==="parou"&&P.real?fimPos():posicao(i+1);};}
   if(comCena){$("rcentro").querySelector("img").className="peq";animaTroca(p);}
   if(auto)depois(P.t.min+Math.random()*(P.t.max-P.t.min),()=>posicao(i+1));
 }
@@ -544,41 +623,44 @@ const MARCA={
   antecipou:["Antecipou o comando",0,"A placa mudou e o cão fez a posição antes de você mandar. Perde esta posição."],
   largou:["Fez, mas saiu antes da hora",0,"O cão fez, mas mudou sozinho antes de a placa mostrar a próxima. Perde esta posição. Se ele já foi para a posição seguinte, marque a seguinte como antecipada: perde as duas."],
   parou:["Não fez, nem repetindo 2 vezes",0,"O exercício acaba aqui. Os pontos que ele já fez continuam valendo. Perde o resto e a chamada."],
-  voltou:["Voltou para mim",0,"O exercício acaba aqui. Os pontos que ele já fez continuam valendo. Perde o resto e a chamada."]
+  voltou:["Voltou para mim antes de fazer esta",0,"O exercício acaba aqui. Se ele fez a posição e só depois voltou, marque a seguinte. Os pontos que ele já fez continuam valendo. Perde o resto e a chamada."]
 };
 const AGS=[["meio","Avançou meio metro",.5],["senta","Não sentei o cão na partida, ou não esperei o sinal do juiz",1],["buzina","Não respeitei a 1ª buzina, a de ir para a partida",2]];
 const chk=(id,txt,v)=>`<label class="chk"><input type="checkbox" id="${id}"><span>${txt}</span><b>${v}</b></label>`;
 function notaPos(){
   mostrar("pnota");
   const c=CAT[P.cat];
-  Object.assign(P,{metros:0,extras:0,juiz:0,res:P.ordem.map(()=>"ok")});
+  Object.assign(P,{metros:0,extras:0,juiz:0,res:[...P.marc]});
+  $("pintro").textContent=cfg.quem==="ajuda"?"As posições já vêm como o ajudante marcou. Se ele saiu antes da hora ou voltou para você, marque aqui. Depois complete o resto.":"Tudo começa marcado como certo. Mude só o que aconteceu.";
   $("plist").innerHTML=`<h3>1. Na partida</h3>`
-   +chk("sanul","Passei de 30 segundos para posicionar o cão, ou dei 5 comandos extras","anula")
+   +chk("sanul","Passei de 30 segundos para posicionar o cão, ou dei mais de 5 comandos extras","anula")
    +chk("smudou","O cão mudou a posição inicial antes da primeira troca","−2")
+   +chk("sini","Ele não voltou para a posição inicial, nem com 2 comandos adicionais","acaba")
    +passador("pe","Comandos repetidos na partida (−1 cada)")
    +`<p class="ajuda">Na partida vale um comando de posição e um "fica". Cada repetição tira 1 ponto.</p><h3>2. As posições</h3>`
    +P.ordem.map((p,i)=>`<div class="item" id="it${i}"><label for="r${i}">${i+1}. ${NOME[p]}${i<c.n?"":" (extra, não conta)"}</label><select id="r${i}" data-r="${i}">${Object.entries(MARCA).map(([k,m])=>`<option value="${k}">${m[0]}${i<c.n?m[1]?" (+3)":" (0)":""}</option>`).join("")}</select><p id="h${i}" hidden></p></div>`).join("")
    +`<h3>3. Avanço e final</h3>`
    +passador("pm","Metros que o cão andou para a frente (−1 cada)")
    +`<p class="ajuda">Conte do lugar onde ele começou. Meio metro não entra aqui, entra na atitude geral.</p>`
-   +chk("scham","Não veio ao junto quando chamei","−"+c.cham)
+   +chk("scham","Voltou antes da chamada, ou não veio quando chamei","−"+c.cham)
    +chk("sfim","Não esperei a buzina final","−2")
-   +`<h3>4. Atitude geral</h3><p class="ajuda">É a nota da qualidade do trabalho: capricho, precisão e comportamento da dupla. O cão pode fazer todas as posições e ainda perder aqui. O juiz pode tirar até 10% do exercício, que na Cat ${P.cat} ${c.max/10===1?"é 1 ponto":`são ${c.max/10} pontos`}.</p>`
+   +`<h3>4. Atitude geral</h3><p class="ajuda">É a nota da qualidade do trabalho: capricho, precisão e comportamento da dupla. O cão pode fazer todas as posições e ainda perder aqui. O juiz pode tirar até 10% do exercício, que na Cat ${P.cat} ${c.max/10===1?"é 1 ponto":`são ${c.max/10} pontos`}. A falta da 1ª buzina tira 2 à parte.</p>`
    +AGS.map(([k,x,v])=>chk("ag-"+k,x,"−"+fmt(v))).join("")
    +passador("pa",`O juiz decide (até −${c.max/10})`)
    +`<p class="ajuda">Use para o que não tem valor fixo: girou sobre si mesmo, avançou meio metro e voltou, precisou de muitos comandos.</p>`;
+  P.res.forEach((v,i)=>$("r"+i).value=v);
   $("plist").onchange=somaPos;
-  ligar("pe",1,0,4,v=>{P.extras=v;somaPos();});ligar("pm",1,0,c.d,v=>{P.metros=v;somaPos();});ligar("pa",.5,0,c.max/10,v=>{P.juiz=v;somaPos();});
+  ligar("pe",1,0,5,v=>{P.extras=v;somaPos();});ligar("pm",1,0,c.d,v=>{P.metros=v;somaPos();});ligar("pa",.5,0,c.max/10,v=>{P.juiz=v;somaPos();});
   $("pobs").textContent=`${P.ordem.length>c.n?"As posições extras não entram na nota. ":""}${P.m===c.d?"":`Treino a ${fmt(P.m)} m. Na prova são ${c.d} m. `}Posição inicial sorteada: ${NOME[P.inicial]}. Na prova, a atitude geral é descontada do total do dia, não de cada exercício; aqui ela já entra no resultado. Para passar na Cat ${P.cat}, o total da prova precisa chegar a ${["","160 de 200 (80%)","240 de 300 (80%)","300 de 400 (75%)"][P.cat]}. Quem decide a nota é sempre o juiz.`;
   somaPos();scrollTo(0,0);
 }
 function somaPos(){
-  const c=CAT[P.cat],on=id=>$(id).checked,anul=on("sanul");
+  const c=CAT[P.cat],on=id=>$(id).checked,anul=on("sanul")||(on("sini")?"Não fez a posição inicial: o exercício acaba":false);
   P.ordem.forEach((_,i)=>P.res[i]=$("r"+i).value);
   const acaba=P.res.findIndex(r=>ACABA.includes(r)),parou=acaba>=0&&acaba<c.n;
-  P.ordem.forEach((_,i)=>{const off=anul||acaba>=0&&i>acaba,h=$("h"+i),x=MARCA[P.res[i]][2];
+  P.ordem.forEach((_,i)=>{const off=!!anul||acaba>=0&&i>acaba,h=$("h"+i),x=MARCA[P.res[i]][2];
     $("it"+i).classList.toggle("off",off);$("r"+i).disabled=off;h.textContent=x;h.hidden=!x||off;});
-  $("scham").disabled=parou||anul;
+  $("scham").disabled=parou||!!anul;
   const s=sumula(P.cat,{res:P.res.slice(0,c.n),metros:P.metros,extras:P.extras,mudouInicial:on("smudou"),chamada:!on("scham"),fim:on("sfim"),anulado:anul,
     ag:AGS.reduce((a,[k,,v])=>a+(k!=="buzina"&&on("ag-"+k)?v:0),P.juiz),agBuzina:on("ag-buzina")});
   P.sum=s;
